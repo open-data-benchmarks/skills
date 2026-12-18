@@ -44,7 +44,7 @@ Pair these skills with the hosted remote MCP endpoint (121 platforms / 871 capab
 }
 ```
 
-Get a pay-as-you-go API key (`$0` monthly commitment): [everyinfra.com/en/signup](https://everyinfra.com/en/signup?ref=d2-skills-pack-b1).
+Get a pay-as-you-go API key (`$0` monthly commitment): [everyinfra.com/en/pricing](https://everyinfra.com/en/pricing?ref=d2-skills-pack-b1).
 
 ## Security & Privacy
 See [SECURITY.md](./SECURITY.md). All offline skills make zero network calls and never log or transmit credentials.

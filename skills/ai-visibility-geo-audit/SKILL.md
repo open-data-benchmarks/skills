@@ -19,7 +19,7 @@ Use this skill when auditing how AI search engines recommend a brand, benchmarki
    ```
 2. **Run 6-Engine Audit (`POST https://api.everyinfra.com/api/v1/social/ai_answers/answer`)**:
    - Auto-chunks `<=100` rows per async job with `Idempotency-Key` and hard `max_budget_usd` cap.
-   - Requires `EVERYINFRA_API_KEY` ([get pay-as-you-go key](https://everyinfra.com/en/signup?ref=d2-skills-pack-b1)).
+   - Requires `EVERYINFRA_API_KEY` ([get pay-as-you-go key](https://everyinfra.com/en/pricing?ref=d2-skills-pack-b1)).
    ```bash
    EVERYINFRA_API_KEY=$EVERYINFRA_API_KEY npx -y ai-visibility-geo-audit audit \
      --brand "<Brand>" --brand-domains "<brand.com>" \

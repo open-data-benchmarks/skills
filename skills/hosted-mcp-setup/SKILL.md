@@ -42,4 +42,4 @@ claude mcp add scraper-antibot-diagnose -- npx -y scraper-antibot-diagnose-mcp m
 claude mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 ```
 
-Get a pay-as-you-go API key (`$0` monthly floor, failed calls `$0`): `https://everyinfra.com/en/signup?ref=d2-skills-pack-b1`.
+Get a pay-as-you-go API key (`$0` monthly floor, failed calls `$0`): `https://everyinfra.com/en/pricing?ref=d2-skills-pack-b1`.
