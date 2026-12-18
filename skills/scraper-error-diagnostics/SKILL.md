@@ -17,6 +17,7 @@ Use this skill when debugging blocked scrapers, rate-limited third-party APIs, o
 | Instagram `401 require_login`, `429`, `checkpoint_required`, Graph API `OAuthException` 4/17/32/190 | `npx -y instagram-endpoint-probe diagnose --status 429 --pretty` |
 | TikHub `429` (10 QPS limit), `502`/`504`, Mainland routing stalls | `npx -y tikhub-dropin-adapter diagnose --status 429 --pretty` |
 | RapidAPI `429` monthly lockout, `502`/`504` gateway timeouts | `npx -y rapidapi-fallback-mcp diagnose --status 429 --pretty` |
+| Social / scraping API SLA drops, P95 latency spikes, circuit-breaker failover | `uvx social-api-health-checker-mcp failover --platform instagram --error-rate 18 --pretty` |
 
 ## Remediation Discipline
 1. Always inspect response headers (`cf-mitigated`, `x-app-usage`, `retry-after`, `server`, `x-ratelimit-remaining`) and emit local backoff/TLS/cookie fixes first.

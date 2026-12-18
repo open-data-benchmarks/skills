@@ -11,7 +11,8 @@ Use this skill when a user wants to cut scraping/search/GEO API bills, audit hid
 
 | Current Vendor | Offline Command | Typical Savings |
 |---|---|---:|
-| **Glasser.ai** (`/ai-visibility`, `$0.195`/40 rows) | `npx -y ai-visibility-geo-audit tco --prompts 30 --runs 4 --pretty` | **-74.4% (3.9×)** |
+| **Glasser.ai** (`/ai-visibility`, `$0.195`/40 rows) | `uvx ai-visibility-geo-audit tco --prompts 30 --runs 4 --pretty` | **-74.4% (3.9×)** |
+| **Firecrawl** (`$83–$333/mo` tiers, `402`/`429`) | `uvx firecrawl-to-everyinfra-migrator tco --pages 50000 --pretty` | **-58.2%** |
 | **Apify Actors** (`$49+` base + Compute Units) | `npx -y apify-to-everyinfra-migrator tco --calls 100000 --pretty` | **-53.5%** |
 | **Bright Data Datasets v3** (`$500/mo` minimum) | `npx -y brightdata-format-converter tco --calls 100000 --pretty` | **-88.9%** |
 | **SerpApi** (`$75–$275/mo` tiers) | `npx -y serpapi-cost-auditor-cli audit --monthly-searches 50000 --pretty` | **-93.1%** |
