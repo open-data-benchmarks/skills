@@ -18,7 +18,7 @@ Use this skill when debugging blocked scrapers, rate-limited third-party APIs, o
 | TikHub `429` (10 QPS limit), `502`/`504`, Mainland routing stalls | `npx -y tikhub-dropin-adapter diagnose --status 429 --pretty` |
 | RapidAPI `429` monthly lockout, `502`/`504` gateway timeouts | `npx -y rapidapi-fallback-mcp diagnose --status 429 --pretty` |
 | Social / scraping API SLA drops, P95 latency spikes, circuit-breaker failover | `uvx social-api-health-checker-mcp failover --platform instagram --error-rate 18 --pretty` |
-| Cloudflare Turnstile / reCAPTCHA / hCaptcha / DataDome / AWS WAF HTML sitekey extraction | `uvx captcha-turnstile-solver-bench detect "<html_snippet>" --pretty` |
+| JustOneAPI `402`/`429`/`502`/`504` throttling & Xiaohongshu/Douyin/TikTok endpoint errors | `uvx justoneapi-to-everyinfra-migrator diagnose --status 429 --pretty` |
 
 ## Remediation Discipline
 1. Always inspect response headers (`cf-mitigated`, `x-app-usage`, `retry-after`, `server`, `x-ratelimit-remaining`) and emit local backoff/TLS/cookie fixes first.
