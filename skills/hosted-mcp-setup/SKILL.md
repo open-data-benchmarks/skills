@@ -1,0 +1,45 @@
+---
+name: hosted-mcp-setup
+description: Configure Hosted HTTP MCP (https://api.everyinfra.com/mcp) and zero-key offline stdio MCP servers in 30 seconds for Claude Code, Cursor, Cline, Windsurf, Codex, and OpenClaw with budget guardrails.
+---
+
+# Hosted & Local MCP Quick Setup (`hosted-mcp-setup`)
+
+Use this skill to wire EveryInfra Hosted HTTP MCP or Open Data Benchmarks zero-key local MCP tools into any MCP-compatible AI agent.
+
+## 1. Hosted HTTP MCP (Zero Local Dependencies · 121 Platforms)
+
+### Claude Code
+```bash
+claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
+  --header "Authorization: Bearer $EVERYINFRA_API_KEY"
+```
+
+### Cursor / Cline / Windsurf (`mcp.json`)
+```json
+{
+  "mcpServers": {
+    "everyinfra": {
+      "type": "http",
+      "url": "https://api.everyinfra.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${EVERYINFRA_API_KEY}"
+      }
+    }
+  }
+}
+```
+
+## 2. Zero-Key Offline Local MCP Tools (`npx` / `uvx`)
+```bash
+# AI Visibility & GEO Audit (6 engines)
+claude mcp add ai-visibility-geo-audit -- npx -y ai-visibility-geo-audit mcp
+
+# Anti-bot / 403 / 429 Diagnostics
+claude mcp add scraper-antibot-diagnose -- npx -y scraper-antibot-diagnose-mcp mcp
+
+# Apify Actor Migrator & TCO Auditor
+claude mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
+```
+
+Get a pay-as-you-go API key (`$0` monthly floor, failed calls `$0`): `https://everyinfra.com/en/signup?ref=d2-skills-pack-b1`.

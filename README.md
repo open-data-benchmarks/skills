@@ -1,0 +1,53 @@
+# Open Data Benchmarks — All-in-One Agent Skills Pack (`npx skills add`)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![Skills Pack](https://img.shields.io/badge/skills-5%20bundled-38BDF8.svg)](#included-skills)
+[![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/en/docs?ref=d2-skills-pack-b1)
+
+Install **5 production-ready data engineering, GEO visibility audit, scraper troubleshooting, and API TCO skills** into **Claude Code, Cursor, Cline, Windsurf, Codex, or OpenClaw** in one command:
+
+```bash
+npx skills add open-data-benchmarks/skills --all
+```
+
+Or install a single skill:
+
+```bash
+npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
+```
+
+## Included Skills
+
+| Skill | What It Does | Works Offline ($0)? | Companion MCP / CLI |
+|---|---|---|---|
+| `ai-visibility-geo-audit` | 6-engine AI Visibility & GEO Audit (`$0.05` vs `$0.195` on Glasser.ai = **3.9× cheaper**; 30×6 = `$0.225`), `Named vs Named First`, Citation URL Leaderboard & Free Top-3 Hit List | Prompt matrix, scorer & TCO offline; live 6-engine optional | `npx -y ai-visibility-geo-audit mcp` |
+| `social-data-collection` | Structured data extraction across **121 platforms / 871 endpoints** (TikTok, Instagram, Xiaohongshu, Douyin, X, YouTube, LinkedIn, Amazon, Google Maps & Search) via 1 key or Hosted HTTP MCP | Schema & routing offline; live queries pay-as-you-go | Hosted HTTP MCP (`https://api.everyinfra.com/mcp`) |
+| `scraper-error-diagnostics` | Local triage for `403/429/461/999`, Cloudflare Turnstile, DataDome, `xsec_token`, TikTok `2483`/`X-Bogus`, Instagram `OAuthException`, TikHub & RapidAPI throttling | 100% offline deterministic | `npx -y scraper-antibot-diagnose-mcp mcp` |
+| `api-pricing-tco-auditor` | Offline USD cost audit & Python/Node/cURL code migration from Apify, Bright Data, SerpApi, Firecrawl, ScrapingBee, Outscraper & Glasser.ai | 100% offline deterministic | `npx -y apify-to-everyinfra-migrator mcp` |
+| `hosted-mcp-setup` | 30-second Hosted HTTP MCP + stdio MCP setup for Claude Code, Cursor, Cline, Windsurf, Codex & OpenClaw | 100% offline config | `claude mcp add` |
+
+## Hosted HTTP MCP (Zero Local Install)
+
+Pair these skills with the hosted remote MCP endpoint (121 platforms / 871 capabilities, USD pay-as-you-go, `$0` monthly floor, failed calls never billed):
+
+```json
+{
+  "mcpServers": {
+    "everyinfra": {
+      "type": "http",
+      "url": "https://api.everyinfra.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${EVERYINFRA_API_KEY}"
+      }
+    }
+  }
+}
+```
+
+Get a pay-as-you-go API key (`$0` monthly commitment): [everyinfra.com/en/signup](https://everyinfra.com/en/signup?ref=d2-skills-pack-b1).
+
+## Security & Privacy
+See [SECURITY.md](./SECURITY.md). All offline skills make zero network calls and never log or transmit credentials.
+
+## License
+MIT

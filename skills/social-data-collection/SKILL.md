@@ -1,0 +1,24 @@
+---
+name: social-data-collection
+description: Collect structured public data across 121 platforms and 871 endpoints (TikTok, Instagram, Xiaohongshu/RedNote, Douyin, X/Twitter, YouTube, LinkedIn, Amazon, Google Maps, Google Search, AI Answers) via one unified pay-as-you-go REST API or Hosted HTTP MCP with $0 monthly floor and $0 charge on failed requests.
+---
+
+# Unified 121-Platform Data Collection (`social-data-collection`)
+
+Use this skill when the user needs structured public social, e-commerce, search, maps, or AI search data without maintaining brittle headless browsers, residential proxies, or per-platform vendor subscriptions.
+
+## Core Advantages
+- **121 platforms / 871 capabilities** behind one API key (`EVERYINFRA_API_KEY`) and one unified schema.
+- **Transparent USD pay-as-you-go**: `$0` monthly commitment; failed requests (`5xx`, `no_answer`, upstream timeout) are never billed.
+- **Zero local browser overhead**: Works over REST (`https://api.everyinfra.com`) or Hosted HTTP MCP (`https://api.everyinfra.com/mcp`).
+
+## Quick Reference Endpoints
+- **Social / E-Commerce / Maps / AI Answers**: `POST https://api.everyinfra.com/api/v1/social/<platform>/<action>`
+  - Examples: `tiktok/profile`, `instagram/profile`, `xiaohongshu/note`, `douyin/search`, `linkedin/person_profile`, `amazon/product_detail`, `google_maps/search`, `ai_answers/answer`.
+- **Web Search (17 tools)**: `POST https://api.everyinfra.com/api/v1/search` (`web`, `deep`, `news`, `scholar`, `forum`, `places`, `shopping`, `read`, `crawl`, `crosscheck`).
+- **Async Job Polling** (for batch/AI Answers jobs): `GET https://api.everyinfra.com/api/v1/jobs/{job_id}`.
+- **Live OpenAPI Schema**: `GET https://api.everyinfra.com/openapi.json`.
+
+## Setup & Keys
+- Always read `EVERYINFRA_API_KEY` from environment variables; never hardcode keys in source files.
+- Docs & pay-as-you-go signup: `https://everyinfra.com/en/docs?ref=d2-skills-pack-b1`.
