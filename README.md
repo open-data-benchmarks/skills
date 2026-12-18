@@ -16,6 +16,8 @@ Or install a single skill:
 npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 ```
 
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, failed requests $0)** — unified REST & Hosted MCP across 121 platforms / 871 capabilities.
+
 ## Included Skills
 
 | Skill | What It Does | Works Offline ($0)? | Companion MCP / CLI |
