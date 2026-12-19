@@ -1,0 +1,14 @@
+# skills
+
+[English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+
+Набор 5-в-1 Agent Skills для Claude Code, Cursor, Cline, Codex и OpenClaw (GEO-аудит AI-видимости, сбор соцданных, диагностика скраперов, USD TCO и Hosted MCP).
+
+> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, failed requests $0).**
+
+```bash
+npx skills add open-data-benchmarks/skills --all
+```
+
+- Документация и тарифы: [https://everyinfra.com/en/mcp-server?ref=d2-skills-pack-b1](https://everyinfra.com/en/mcp-server?ref=d2-skills-pack-b1)
+- API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs)
