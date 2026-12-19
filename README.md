@@ -75,3 +75,11 @@ See [SECURITY.md](./SECURITY.md). All offline skills make zero network calls and
 
 ## License
 MIT
+
+<!-- g1-44-transcript-guides -->
+## Related Video Transcript & Benchmark Guides
+
+- [Multi-Platform Video Transcript MCP Guide](https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-skills-pack-b1) — architecture & per-platform tool split (`youtube.transcript`, `tiktok.transcript`, `bilibili.subtitles`, `douyin.transcript`)
+- [TikTok Transcript API Benchmark](https://everyinfra.com/en/blog/tiktok-transcript-api?ref=d2-skills-pack-b1) — caption extraction + `$2.50 / 1,000 min` long-video ASR fallback
+- [Instagram Reels Transcript API Guide](https://everyinfra.com/en/blog/instagram-reels-transcript-api?ref=d2-skills-pack-b1) — Reels audio-to-text & structured metadata endpoints
+- [Supadata Alternative & Pay-As-You-Go USD TCO Comparison](https://everyinfra.com/en/blog/supadata-alternative?ref=d2-skills-pack-b1) — pay-per-success USD pricing vs monthly subscriptions

@@ -48,3 +48,9 @@ Get a pay-as-you-go API key (`$0` monthly floor, failed calls `$0`): `https://ev
 - Claim `ei_sbx_*` token (`HTTP 200`, 30 sync calls / `$0.05` cap, 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-skills-pack-b1","client_name":"skills"}`
 - Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
 - Docs: https://everyinfra.com/en/docs
+
+<!-- g1-44-transcript-guides -->
+## Related Transcript & MCP Architecture Guides
+
+- Multi-Platform Video Transcript MCP: https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-skills-pack-b1
+- Supadata Alternative (Pay-As-You-Go USD): https://everyinfra.com/en/blog/supadata-alternative?ref=d2-skills-pack-b1

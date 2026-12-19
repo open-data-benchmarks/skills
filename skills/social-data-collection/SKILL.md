@@ -22,3 +22,10 @@ Use this skill when the user needs structured public social, e-commerce, search,
 ## Setup & Keys
 - Always read `EVERYINFRA_API_KEY` from environment variables; never hardcode keys in source files.
 - Docs & pay-as-you-go signup: `https://everyinfra.com/en/docs?ref=d2-skills-pack-b1`.
+
+<!-- g1-44-transcript-guides -->
+## Related Video Transcript Guides
+
+- TikTok Transcript API: https://everyinfra.com/en/blog/tiktok-transcript-api?ref=d2-skills-pack-b1
+- Instagram Reels Transcript API: https://everyinfra.com/en/blog/instagram-reels-transcript-api?ref=d2-skills-pack-b1
+- Multi-Platform Video Transcript MCP: https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-skills-pack-b1
