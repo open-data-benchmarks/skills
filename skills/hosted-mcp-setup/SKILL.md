@@ -43,3 +43,8 @@ claude mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 ```
 
 Get a pay-as-you-go API key (`$0` monthly floor, failed calls `$0`): `https://everyinfra.com/en/pricing?ref=d2-skills-pack-b1`.
+
+## Zero-Signup Live Sandbox
+- Claim `ei_sbx_*` token (`HTTP 200`, 30 sync calls / `$0.05` cap, 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-skills-pack-b1","client_name":"skills"}`
+- Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
+- Docs: https://everyinfra.com/en/docs
