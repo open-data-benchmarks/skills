@@ -1,6 +1,6 @@
 # Open Data Benchmarks — All-in-One Agent Skills Pack (`npx skills add`)
 
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [USD Billing](./BILLING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Skills Pack](https://img.shields.io/badge/skills-6%20bundled-38BDF8.svg)](#included-skills)
 [![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/en/docs?ref=d2-skills-pack-b1)

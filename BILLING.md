@@ -1,0 +1,19 @@
+# Transparent Pay-As-You-Go USD Billing — 121 Platforms / 873 Capabilities
+
+> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, failed requests $0, balance never expires).**
+
+## Representative Live Sync Endpoint Rates (USD)
+| Platform / Workflow | Live Rate (USD) | Zero-Signup Sandbox Eligible? |
+|---|---|---|
+| YouTube / TikTok / Douyin / Instagram transcripts & captions | **`$0.56 / 1K`** (`+ $2.50 / 1,000 min` long-video no-caption ASR) | Yes (`<= $0.006/call`: 30 calls or `5 US cents`) |
+| Bilibili subtitles (`bilibili.subtitles`) | **`$0.79 / 1K`** (`+ $2.50 / 1,000 min` long-video ASR) | Yes |
+| Web Scraping / Markdown (`web.scrape`, Firecrawl replacement) | **`$0.69 / 1K`** | Yes |
+| Xiaohongshu / RedNote (20 standard sync endpoints: `search`, `comments`, `note`, `profile`, etc.) | **`$5.56 / 1K`** (`$0.00556/call`) | Yes |
+| Xiaohongshu Pugongying (`pgy_content_square`) | **`$16.00 / 1K`** (`$0.016/call`) | Funded pay-as-you-go key (`> $0.006/call` sandbox cap) |
+| Failed / errored calls | **`$0.00`** | Never billed |
+
+## Zero-Signup Sandbox Rules
+- Endpoint: `POST https://api.everyinfra.com/api/v1/sandbox/token` (`HTTP 200` → `ei_sbx_*` key)
+- Quota: `30` calls or `5 US cents` of usage, `24h` TTL, `1` key per network & device per day, cheap sync data actions (`<= $0.006/call`)
+- Live machine-readable catalog counts: `GET https://api.everyinfra.com/api/v1/stats.json`
+- Full Pricing Page: https://everyinfra.com/en/pricing?ref=d2-skills-bill-b1
