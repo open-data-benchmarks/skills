@@ -29,3 +29,12 @@ Use this skill when the user needs structured public social, e-commerce, search,
 - TikTok Transcript API: https://everyinfra.com/en/blog/tiktok-transcript-api?ref=d2-skills-pack-b1
 - Instagram Reels Transcript API: https://everyinfra.com/en/blog/instagram-reels-transcript-api?ref=d2-skills-pack-b1
 - Multi-Platform Video Transcript MCP: https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-skills-pack-b1
+
+<!-- g1-wave11-vertical-guides -->
+## Vertical E-Commerce, Reviews, Jobs & Property Guides
+
+- Walmart & Amazon Product & Reviews API: https://everyinfra.com/en/blog/walmart-amazon-product-reviews-api-guide?ref=d2-skills-w11-b1
+- Trustpilot & Yelp Reviews API Comparison: https://everyinfra.com/en/blog/trustpilot-yelp-reviews-api-comparison?ref=d2-skills-w11-b1
+- Indeed & Glassdoor Jobs & Reviews API: https://everyinfra.com/en/blog/indeed-glassdoor-jobs-reviews-api-guide?ref=d2-skills-w11-b1
+- Realtor & Zillow Property Data API: https://everyinfra.com/en/blog/realtor-zillow-property-data-api-comparison?ref=d2-skills-w11-b1
+- Airbnb Market Analytics API: https://everyinfra.com/en/blog/airbnb-api-market-analytics-scraper-guide?ref=d2-skills-w11-b1
