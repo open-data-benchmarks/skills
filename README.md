@@ -2,10 +2,10 @@
 
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Skills Pack](https://img.shields.io/badge/skills-5%20bundled-38BDF8.svg)](#included-skills)
+[![Skills Pack](https://img.shields.io/badge/skills-6%20bundled-38BDF8.svg)](#included-skills)
 [![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/en/docs?ref=d2-skills-pack-b1)
 
-Install **5 production-ready data engineering, GEO visibility audit, scraper troubleshooting, and API TCO skills** into **Claude Code, Cursor, Cline, Windsurf, Codex, or OpenClaw** in one command:
+Install **6 production-ready data engineering, GEO visibility audit, scraper troubleshooting, and API TCO skills** into **Claude Code, Cursor, Cline, Windsurf, Codex, or OpenClaw** in one command:
 
 ```bash
 npx skills add open-data-benchmarks/skills --all
@@ -27,6 +27,7 @@ npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 | `social-data-collection` | Structured data extraction across **121 platforms / 873 endpoints** (TikTok, Instagram, Xiaohongshu, Douyin, X, YouTube, LinkedIn, Amazon, Google Maps & Search) via 1 key or Hosted HTTP MCP | Schema & routing offline; live queries pay-as-you-go | Hosted HTTP MCP (`https://api.everyinfra.com/mcp`) |
 | `scraper-error-diagnostics` | Local triage for `403/429/461/999`, Cloudflare Turnstile, DataDome, `xsec_token`, TikTok `2483`/`X-Bogus`, Instagram `OAuthException`, TikHub & RapidAPI throttling | 100% offline deterministic | `npx -y scraper-antibot-diagnose-mcp mcp` |
 | `api-pricing-tco-auditor` | Offline USD cost audit & Python/Node/cURL code migration from Apify, Bright Data, SerpApi, Firecrawl, ScrapingBee, Outscraper & Glasser.ai | 100% offline deterministic | `npx -y apify-to-everyinfra-migrator mcp` |
+| `xiaohongshu-rednote-research` | Dedicated Xiaohongshu (RedNote) note search, nested comment export, Pugongying (`pgy_content_square` `$16.00/1K`) creator screening & brand sentiment (**20 std sync endpoints @ `$5.56/1K`**, sandbox eligible) | Schema & cost planning offline; zero-signup sandbox for 20 std endpoints | `npx -y xhs-url-debugger-cli` · [Xiaohongshu API](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhs-skills-b1) |
 | `hosted-mcp-setup` | 30-second Hosted HTTP MCP + stdio MCP setup for Claude Code, Cursor, Cline, Windsurf, Codex & OpenClaw | 100% offline config | `claude mcp add` |
 
 ## Hosted HTTP MCP (Zero Local Install)
