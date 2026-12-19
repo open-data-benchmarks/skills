@@ -84,3 +84,10 @@ MIT
 - [TikTok Transcript API Benchmark](https://everyinfra.com/en/blog/tiktok-transcript-api?ref=d2-skills-pack-b1) — caption extraction + `$2.50 / 1,000 min` long-video ASR fallback
 - [Instagram Reels Transcript API Guide](https://everyinfra.com/en/blog/instagram-reels-transcript-api?ref=d2-skills-pack-b1) — Reels audio-to-text & structured metadata endpoints
 - [Supadata Alternative & Pay-As-You-Go USD TCO Comparison](https://everyinfra.com/en/blog/supadata-alternative?ref=d2-skills-pack-b1) — pay-per-success USD pricing vs monthly subscriptions
+
+<!-- g1-wave8-mcp-guides -->
+## Remote MCP & AI Agent Integration Guides
+
+- [Gemini Helium Remote MCP & Parallel Data Tools](https://everyinfra.com/en/blog/gemini-helium-remote-mcp-parallel-data-tools?ref=d2-skills-w8-b1) — parallel tool execution over hosted remote MCP
+- [GPT Live 1.2 Voice & Video Agent Social Data Guide](https://everyinfra.com/en/blog/gpt-live-1-2-voice-video-agent-social-data?ref=d2-skills-w8-b1) — low-latency real-time social data for voice/video agents
+- [PydanticAI + EveryInfra MCP Integration Guide](https://everyinfra.com/en/blog/pydanticai-everyinfra-mcp-guide?ref=d2-skills-w8-b1) — typed Python agents connected to hosted & local MCP servers

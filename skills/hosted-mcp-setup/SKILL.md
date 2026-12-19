@@ -54,3 +54,10 @@ Get a pay-as-you-go API key (`$0` monthly floor, failed calls `$0`): `https://ev
 
 - Multi-Platform Video Transcript MCP: https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-skills-pack-b1
 - Supadata Alternative (Pay-As-You-Go USD): https://everyinfra.com/en/blog/supadata-alternative?ref=d2-skills-pack-b1
+
+<!-- g1-wave8-mcp-guides -->
+## Framework & Model Integration Guides
+
+- Gemini Helium Remote MCP: https://everyinfra.com/en/blog/gemini-helium-remote-mcp-parallel-data-tools?ref=d2-skills-w8-b1
+- GPT Live 1.2 Voice/Video Agent Social Data: https://everyinfra.com/en/blog/gpt-live-1-2-voice-video-agent-social-data?ref=d2-skills-w8-b1
+- PydanticAI + MCP Guide: https://everyinfra.com/en/blog/pydanticai-everyinfra-mcp-guide?ref=d2-skills-w8-b1
