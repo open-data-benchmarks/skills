@@ -1,6 +1,6 @@
 ---
 name: social-data-collection
-description: Collect structured public data across 121 platforms and 871 endpoints (TikTok, Instagram, Xiaohongshu/RedNote, Douyin, X/Twitter, YouTube, LinkedIn, Amazon, Google Maps, Google Search, AI Answers) via one unified pay-as-you-go REST API or Hosted HTTP MCP with $0 monthly floor and $0 charge on failed requests.
+description: Collect structured public data across 121 platforms and 873 endpoints (TikTok, Instagram, Xiaohongshu/RedNote, Douyin, X/Twitter, YouTube, LinkedIn, Amazon, Google Maps, Google Search, AI Answers) via one unified pay-as-you-go REST API or Hosted HTTP MCP with $0 monthly floor and $0 charge on failed requests.
 ---
 
 # Unified 121-Platform Data Collection (`social-data-collection`)

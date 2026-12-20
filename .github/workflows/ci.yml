@@ -12,6 +12,6 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
       - run: |
-          OUT=$(npx -y skills add . --list 2>&1)
+          OUT=$(NO_COLOR=1 npx -y skills add . --list 2>&1)
           echo "$OUT"
-          echo "$OUT" | grep -q "Found 6 skills"
+          printf "%s\n" "$OUT" | sed -E 's/\x1b\[[0-9;]*m//g' | grep -q "Found 6 skills"
