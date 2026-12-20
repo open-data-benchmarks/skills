@@ -10,5 +10,5 @@ Claude Code・Cursor・Cline・Codex・OpenClaw 向け 5-in-1 Agent Skills パ�
 npx skills add open-data-benchmarks/skills --all
 ```
 
-- ドキュメント・料金: [https://everyinfra.com/en/mcp-server?ref=d2-skills-pack-b1](https://everyinfra.com/en/mcp-server?ref=d2-skills-pack-b1)
+- ドキュメント・料金: [https://everyinfra.com/app?ref=d2-skills-pack-b1](https://everyinfra.com/app?ref=d2-skills-pack-b1)
 - API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs)
