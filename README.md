@@ -30,7 +30,7 @@ npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 | `social-data-collection` | Structured data extraction across **121 platforms / 873 endpoints** (TikTok, Instagram, Xiaohongshu, Douyin, X, YouTube, LinkedIn, Amazon, Google Maps & Search) via 1 key or Hosted HTTP MCP | Schema & routing offline; live queries pay-as-you-go | Hosted HTTP MCP (`https://api.everyinfra.com/mcp`) |
 | `scraper-error-diagnostics` | Local triage for `403/429/461/999`, Cloudflare Turnstile, DataDome, `xsec_token`, TikTok `2483`/`X-Bogus`, Instagram `OAuthException`, TikHub & RapidAPI throttling | 100% offline deterministic | `npx -y scraper-antibot-diagnose-mcp mcp` |
 | `api-pricing-tco-auditor` | Offline USD cost audit & Python/Node/cURL code migration from Apify, Bright Data, SerpApi, Firecrawl, ScrapingBee, Outscraper & Glasser.ai | 100% offline deterministic | `npx -y apify-to-everyinfra-migrator mcp` |
-| `xiaohongshu-rednote-research` | Dedicated Xiaohongshu (RedNote) note search, nested comment export, Pugongying (`pgy_content_square` `$16.00/1K`) creator screening & brand sentiment (**20 std sync endpoints @ `$5.56/1K`**, sandbox eligible) | Schema & cost planning offline; zero-signup sandbox for 20 std endpoints | `npx -y xhs-url-debugger-cli` · [Xiaohongshu API](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhs-skills-b1) |
+| `xiaohongshu-rednote-research` | Dedicated Xiaohongshu (RedNote) note search, nested comment export, Pugongying (`pgy_content_square` `$16.00/1K`) creator screening & brand sentiment (**20 std sync endpoints @ `$5.56/1K`**, sandbox eligible) | Schema & cost planning offline; zero-signup sandbox for 20 std endpoints | `npx -y xhs-url-debugger-cli` · [Xiaohongshu API](https://everyinfra.com/app?ref=d2-xhs-skills-b1) |
 | `hosted-mcp-setup` | 30-second Hosted HTTP MCP + stdio MCP setup for Claude Code, Cursor, Cline, Windsurf, Codex & OpenClaw | 100% offline config | `claude mcp add` |
 
 <!-- free-browser-transcript-tools -->
@@ -59,7 +59,7 @@ Pair these skills with the hosted remote MCP endpoint (121 platforms / 873 capab
 }
 ```
 
-Get a pay-as-you-go API key (`$0` monthly commitment): [everyinfra.com/en/pricing](https://everyinfra.com/en/pricing?ref=d2-skills-pack-b1).
+Get a pay-as-you-go API key (`$0` monthly commitment): [everyinfra.com/en/pricing](https://everyinfra.com/app?ref=d2-skills-pack-b1).
 
 ## Zero-Signup Live Sandbox (30 Free Calls · No Credit Card)
 
@@ -80,7 +80,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
 curl -sS https://api.everyinfra.com/api/v1/stats.json
 ```
 
-- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/en/mcp-server?ref=d2-skills-pack-b1](https://everyinfra.com/en/mcp-server?ref=d2-skills-pack-b1)
+- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/en/docs?ref=d2-skills-pack-b1](https://everyinfra.com/en/docs?ref=d2-skills-pack-b1)
 
 ## Security & Privacy
 See [SECURITY.md](./SECURITY.md). All offline skills make zero network calls and never log or transmit credentials.
