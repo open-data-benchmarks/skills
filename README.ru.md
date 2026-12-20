@@ -10,7 +10,7 @@
 npx skills add open-data-benchmarks/skills --all
 ```
 
-- Документация и тарифы: [https://everyinfra.com/en/mcp-server?ref=d2-skills-pack-b1](https://everyinfra.com/en/mcp-server?ref=d2-skills-pack-b1)
+- Документация и тарифы: [https://everyinfra.com/app?ref=d2-skills-pack-b1](https://everyinfra.com/app?ref=d2-skills-pack-b1)
 - API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs)
 
 <!-- c3-socialjsonbot-ru -->

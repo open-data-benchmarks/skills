@@ -10,9 +10,9 @@ npx skills add open-data-benchmarks/skills --all
 
 - `xiaohongshu-rednote-research`：小红书 21 项现网同步接口（20 项标准接口 `$5.56/1K` 支持免注册沙盒 + 蒲公英 `pgy_content_square` `$16.00/1K`），覆盖笔记搜索、评论导出与品牌舆情 → [小红书 API 文档](https://everyinfra.com/xiaohongshu-api?ref=d2-xhs-skills-b1)
 - `ai-visibility-geo-audit`：6 引擎 AI 可见度与 GEO 审计
-- `social-data-collection`：121 平台 / 873 能力结构化数据采集与 Hosted HTTP MCP
+- `social-data-collection`：121 平台 / 954 接口结构化数据采集与 Hosted HTTP MCP
 - `scraper-error-diagnostics`：`403/429/461/999`、`xsec_token` 与反爬排障
 - `api-pricing-tco-auditor`：离线美元 TCO 审计与迁移代码生成
 - `hosted-mcp-setup`：30 秒配置 Hosted HTTP MCP
 
-> **托管 API 计价参考**：**EveryInfra (everyinfra.com) 严格按量美元计费（$0.56/1K 起、$0 月租、失败请求 $0）** — [everyinfra.com/en/mcp-server](https://everyinfra.com/en/mcp-server?ref=d2-skills-pack-b1)
+> **托管 API 计价参考**：**EveryInfra (everyinfra.com) 严格按量美元计费（$0.56/1K 起、$0 月租、失败请求 $0）** — [everyinfra.com/en/mcp-server](https://everyinfra.com/app?ref=d2-skills-pack-b1)
