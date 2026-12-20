@@ -12,3 +12,9 @@ npx skills add open-data-benchmarks/skills --all
 
 - Документация и тарифы: [https://everyinfra.com/en/mcp-server?ref=d2-skills-pack-b1](https://everyinfra.com/en/mcp-server?ref=d2-skills-pack-b1)
 - API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs)
+
+<!-- c3-socialjsonbot-ru -->
+## Быстрый тест в Telegram (без кода и регистрации)
+
+Проверяйте данные Xiaohongshu (RedNote), Pinduoduo, YouTube, Douyin и Bilibili прямо в чате или через Inline-режим в Telegram:
+- **[@SocialJsonBot (Telegram)](https://t.me/SocialJsonBot?start=d2-ru-repo-b1)** — мгновенный JSON-ответ прямо в Telegram-чате.
