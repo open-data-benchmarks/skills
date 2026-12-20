@@ -10,6 +10,7 @@
 | Web Scraping / Markdown (`web.scrape`, Firecrawl replacement) | **`$0.69 / 1K`** | Yes |
 | Xiaohongshu / RedNote (20 standard sync endpoints: `search`, `comments`, `note`, `profile`, etc.) | **`$5.56 / 1K`** (`$0.00556/call`) | Yes |
 | Xiaohongshu Pugongying (`pgy_content_square`) | **`$16.00 / 1K`** (`$0.016/call`) | Funded pay-as-you-go key (`> $0.006/call` sandbox cap) |
+| Pinduoduo / 拼多多 (`search`/`product_detail` `$5.56/1K`; 5 list endpoints `$3.00/1K`; `shop_info`/`subsidy_check` `$6.00/1K`; `reviews` `$16.67/1K`) | **`$3.00–$30.00 / 1K`** | 9 of 15 `<= $0.006/call` sandbox eligible |
 | Failed / errored calls | **`$0.00`** | Never billed |
 
 ## Zero-Signup Sandbox Rules

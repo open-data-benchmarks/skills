@@ -1,6 +1,6 @@
 ---
 name: social-data-collection
-description: Collect structured public data across 121 platforms and 873 endpoints (TikTok, Instagram, Xiaohongshu/RedNote, Douyin, X/Twitter, YouTube, LinkedIn, Amazon, Google Maps, Google Search, AI Answers) via one unified pay-as-you-go REST API or Hosted HTTP MCP with $0 monthly floor and $0 charge on failed requests.
+description: Collect structured public data across 126 platforms and 944 endpoints (TikTok, Instagram, Xiaohongshu/RedNote, Douyin, X/Twitter, YouTube, LinkedIn, Amazon, Google Maps, Google Search, AI Answers) via one unified pay-as-you-go REST API or Hosted HTTP MCP with $0 monthly floor and $0 charge on failed requests.
 ---
 
 # Unified 121-Platform Data Collection (`social-data-collection`)
@@ -46,3 +46,9 @@ Test video caption extraction directly in your browser with zero signup or credi
 - **[Free YouTube Transcript Extractor](https://everyinfra.com/en/free-tools/youtube-transcript?ref=d2-skills-ft-b1)**
 - **[Free TikTok Transcript Extractor](https://everyinfra.com/en/free-tools/tiktok-transcript?ref=d2-skills-ft-b1)**
 - **[Free Douyin Transcript Extractor](https://everyinfra.com/en/free-tools/douyin-transcript?ref=d2-skills-ft-b1)**
+
+<!-- pdd-unhold-1220 -->
+## Pinduoduo (拼多多) E-Commerce Selection & Reviews (15 Live Sync Endpoints)
+- **9 Sandbox-Eligible Sync Actions (`<= $0.006/call`, `30` calls or `5 US cents` via `POST /api/v1/sandbox/token`)**: `categories`, `channels`, `search_suggest`, `selection_categories`, `trending_searches` (`$3.00/1K`); `search`, `product_detail` (`$5.56/1K`); `shop_info`, `subsidy_check` (`$6.00/1K`).
+- **6 Funded-Key Sync Actions (`> $0.006/call`)**: `home_feed` (`$10.00/1K`), `reviews` (`$16.67/1K`), `channel_feed`/`flash_sales`/`live_ranking`/`subsidy_products` (`$30.00/1K`).
+- Pinduoduo API Docs & Pricing: https://everyinfra.com/en/pinduoduo-api?ref=d2-pdd-skills-b1
