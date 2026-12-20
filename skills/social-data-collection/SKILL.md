@@ -38,3 +38,11 @@ Use this skill when the user needs structured public social, e-commerce, search,
 - Indeed & Glassdoor Jobs & Reviews API: https://everyinfra.com/en/blog/indeed-glassdoor-jobs-reviews-api-guide?ref=d2-skills-w11-b1
 - Realtor & Zillow Property Data API: https://everyinfra.com/en/blog/realtor-zillow-property-data-api-comparison?ref=d2-skills-w11-b1
 - Airbnb Market Analytics API: https://everyinfra.com/en/blog/airbnb-api-market-analytics-scraper-guide?ref=d2-skills-w11-b1
+
+<!-- free-browser-transcript-tools -->
+## Try in Browser Without Signup (Free Video Transcript Tools)
+
+Test video caption extraction directly in your browser with zero signup or credit card:
+- **[Free YouTube Transcript Extractor](https://everyinfra.com/en/free-tools/youtube-transcript?ref=d2-skills-ft-b1)**
+- **[Free TikTok Transcript Extractor](https://everyinfra.com/en/free-tools/tiktok-transcript?ref=d2-skills-ft-b1)**
+- **[Free Douyin Transcript Extractor](https://everyinfra.com/en/free-tools/douyin-transcript?ref=d2-skills-ft-b1)**

@@ -30,6 +30,14 @@ npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 | `xiaohongshu-rednote-research` | Dedicated Xiaohongshu (RedNote) note search, nested comment export, Pugongying (`pgy_content_square` `$16.00/1K`) creator screening & brand sentiment (**20 std sync endpoints @ `$5.56/1K`**, sandbox eligible) | Schema & cost planning offline; zero-signup sandbox for 20 std endpoints | `npx -y xhs-url-debugger-cli` · [Xiaohongshu API](https://everyinfra.com/en/xiaohongshu-api?ref=d2-xhs-skills-b1) |
 | `hosted-mcp-setup` | 30-second Hosted HTTP MCP + stdio MCP setup for Claude Code, Cursor, Cline, Windsurf, Codex & OpenClaw | 100% offline config | `claude mcp add` |
 
+<!-- free-browser-transcript-tools -->
+## Try in Browser Without Signup (Free Video Transcript Tools)
+
+Test video caption extraction directly in your browser with zero signup or credit card:
+- **[Free YouTube Transcript Extractor](https://everyinfra.com/en/free-tools/youtube-transcript?ref=d2-skills-ft-b1)**
+- **[Free TikTok Transcript Extractor](https://everyinfra.com/en/free-tools/tiktok-transcript?ref=d2-skills-ft-b1)**
+- **[Free Douyin Transcript Extractor](https://everyinfra.com/en/free-tools/douyin-transcript?ref=d2-skills-ft-b1)**
+
 ## Hosted HTTP MCP (Zero Local Install)
 
 Pair these skills with the hosted remote MCP endpoint (121 platforms / 873 capabilities, USD pay-as-you-go, `$0` monthly floor, failed calls never billed):
