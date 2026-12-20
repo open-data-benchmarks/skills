@@ -85,6 +85,11 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 ## Security & Privacy
 See [SECURITY.md](./SECURITY.md). All offline skills make zero network calls and never log or transmit credentials.
 
+## Interactive Browser Spaces & Guides
+
+- [YouTube & TikTok Transcript Debugger (HF Space)](https://huggingface.co/spaces/odb-curator/youtube-tiktok-transcript-debugger) · [XHS & Pinduoduo API Playground (HF Space)](https://huggingface.co/spaces/odb-curator/xiaohongshu-pinduoduo-api-playground) · [Scraping API TCO Calculator (HF Space)](https://huggingface.co/spaces/odb-curator/scraping-api-tco-latency-bench)
+- [Pinduoduo Subsidy, Shop & Trending API Guide](https://everyinfra.com/en/blog/pinduoduo-subsidy-shop-trending-api-guide?ref=d2-skills-pack-b1) · [Pinduoduo Reviews & SKU Architecture](https://everyinfra.com/en/blog/pinduoduo-reviews-sku-extraction-architecture?ref=d2-skills-pack-b1)
+
 ## License
 MIT
 
