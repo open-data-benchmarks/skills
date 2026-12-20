@@ -61,3 +61,5 @@ Get a pay-as-you-go API key (`$0` monthly floor, failed calls `$0`): `https://ev
 - Gemini Helium Remote MCP: https://everyinfra.com/en/blog/gemini-helium-remote-mcp-parallel-data-tools?ref=d2-skills-w8-b1
 - GPT Live 1.2 Voice/Video Agent Social Data: https://everyinfra.com/en/blog/gpt-live-1-2-voice-video-agent-social-data?ref=d2-skills-w8-b1
 - PydanticAI + MCP Guide: https://everyinfra.com/en/blog/pydanticai-everyinfra-mcp-guide?ref=d2-skills-w8-b1
+
+- **1-Click API Key Dashboard (`/app`, `$0/mo`, failed calls `$0`)**: https://everyinfra.com/app?ref=d2-skills-app-b1
