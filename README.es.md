@@ -4,7 +4,7 @@
 
 Paquete 5-en-1 de Agent Skills para Claude Code, Cursor, Cline, Codex y OpenClaw (auditoría GEO de visibilidad AI, datos sociales, diagnóstico, TCO USD y Hosted MCP).
 
-> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, failed requests $0).**
+> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go).**
 
 ```bash
 npx skills add open-data-benchmarks/skills --all
