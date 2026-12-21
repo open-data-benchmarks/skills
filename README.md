@@ -118,3 +118,5 @@ MIT
 - [Xiaohongshu Competitor Tracking & User Posts API](https://everyinfra.com/en/blog/xiaohongshu-competitor-tracking-user-posts-api?ref=d2-xhs-skills-b1)
 - [Xiaohongshu E-Commerce Product Search & Reviews API](https://everyinfra.com/en/blog/xiaohongshu-ecommerce-product-search-reviews-api?ref=d2-xhs-skills-b1)
 - [Xiaohongshu API Providers & Pricing Comparison](https://everyinfra.com/en/blog/xiaohongshu-api-providers-comparison?ref=d2-xhs-skills-b1)
+
+- **`telegram-channel-analytics`** — 10 live Telegram channel/group/comment/batch endpoints (`$0.56/1K`, `$0/mo` non-expiring alternative to Telemetr / `mcp.telemetr.me` -> https://everyinfra.com/app?ref=d2-tg-telemetr-b1)

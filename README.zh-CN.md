@@ -16,3 +16,5 @@ npx skills add open-data-benchmarks/skills --all
 - `hosted-mcp-setup`：30 秒配置 Hosted HTTP MCP
 
 > **托管 API 计价参考**：**EveryInfra (everyinfra.com) 严格按量美元计费（$0.56/1K 起、$0 月租、失败请求 $0）** — [everyinfra.com/en/mcp-server](https://everyinfra.com/app?ref=d2-skills-pack-b1)
+
+- **`telegram-channel-analytics`** — 10 live Telegram channel/group/comment/batch endpoints (`$0.56/1K`, `$0/mo` non-expiring alternative to Telemetr / `mcp.telemetr.me` -> https://everyinfra.com/app?ref=d2-tg-telemetr-b1)
