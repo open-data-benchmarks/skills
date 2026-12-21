@@ -20,14 +20,14 @@ Or install a single skill:
 npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 ```
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 138 platforms / 1,134 capabilities.
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 138 platforms / 1,142 capabilities.
 
 ## Included Skills
 
 | Skill | What It Does | Works Offline ($0)? | Companion MCP / CLI |
 |---|---|---|---|
 | `ai-visibility-geo-audit` | 6-engine AI Visibility & GEO Audit (`$0.05` vs `$0.195` on Glasser.ai = **3.9× cheaper**; 30×6 = `$0.225`), `Named vs Named First`, Citation URL Leaderboard & Free Top-3 Hit List | Prompt matrix, scorer & TCO offline; live 6-engine optional | `npx -y ai-visibility-geo-audit mcp` |
-| `social-data-collection` | Structured data extraction across **138 platforms / 1,134 capabilities** (TikTok, Instagram, Xiaohongshu, Douyin, X, YouTube, LinkedIn, Amazon, Google Maps & Search) via 1 key or Hosted HTTP MCP | Schema & routing offline; live queries pay-as-you-go | Hosted HTTP MCP (`https://api.everyinfra.com/mcp`) |
+| `social-data-collection` | Structured data extraction across **138 platforms / 1,142 capabilities** (TikTok, Instagram, Xiaohongshu, Douyin, X, YouTube, LinkedIn, Amazon, Google Maps & Search) via 1 key or Hosted HTTP MCP | Schema & routing offline; live queries pay-as-you-go | Hosted HTTP MCP (`https://api.everyinfra.com/mcp`) |
 | `scraper-error-diagnostics` | Local triage for `403/429/461/999`, Cloudflare Turnstile, DataDome, `xsec_token`, TikTok `2483`/`X-Bogus`, Instagram `OAuthException`, TikHub & RapidAPI throttling | 100% offline deterministic | `npx -y scraper-antibot-diagnose-mcp mcp` |
 | `api-pricing-tco-auditor` | Offline USD cost audit & Python/Node/cURL code migration from Apify, Bright Data, SerpApi, Firecrawl, ScrapingBee, Outscraper & Glasser.ai | 100% offline deterministic | `npx -y apify-to-everyinfra-migrator mcp` |
 | `xiaohongshu-rednote-research` | Dedicated Xiaohongshu (RedNote) note search, nested comment export, Pugongying (`pgy_content_square` `$16.00/1K`) creator screening & brand sentiment (**20 std sync endpoints @ `$5.56/1K`**, sandbox eligible) | Schema & cost planning offline; zero-signup sandbox for 20 std endpoints | `npx -y xhs-url-debugger-cli` · [Xiaohongshu API](https://everyinfra.com/app?ref=d2-xhs-skills-b1) |
@@ -43,7 +43,7 @@ Test video caption extraction directly in your browser with zero signup or credi
 
 ## Hosted HTTP MCP (Zero Local Install)
 
-Pair these skills with the hosted remote MCP endpoint (138 platforms / 1,134 capabilities, USD pay-as-you-go, `$0` monthly floor, failed calls never billed):
+Pair these skills with the hosted remote MCP endpoint (138 platforms / 1,142 capabilities, USD pay-as-you-go, `$0` monthly floor, failed calls never billed):
 
 ```json
 {

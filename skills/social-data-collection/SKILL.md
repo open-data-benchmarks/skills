@@ -8,7 +8,7 @@ description: Collect structured public data across 126 platforms and 944 endpoin
 Use this skill when the user needs structured public social, e-commerce, search, maps, or AI search data without maintaining brittle headless browsers, residential proxies, or per-platform vendor subscriptions.
 
 ## Core Advantages
-- **138 platforms / 1,134 capabilities** behind one API key (`EVERYINFRA_API_KEY`) and one unified schema.
+- **138 platforms / 1,142 capabilities** behind one API key (`EVERYINFRA_API_KEY`) and one unified schema.
 - **Transparent USD pay-as-you-go**: `$0` monthly commitment; failed requests (`5xx`, `no_answer`, upstream timeout) are never billed.
 - **Zero local browser overhead**: Works over REST (`https://api.everyinfra.com`) or Hosted HTTP MCP (`https://api.everyinfra.com/mcp`).
 

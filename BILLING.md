@@ -1,4 +1,4 @@
-# Transparent Pay-As-You-Go USD Billing — 138 platforms / 1,134 capabilities
+# Transparent Pay-As-You-Go USD Billing — 138 platforms / 1,142 capabilities
 
 > **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go, balance never expires).**
 
