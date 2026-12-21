@@ -5,10 +5,10 @@
 <!-- direct-app-cta -->
 > **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-skills-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Skills Pack](https://img.shields.io/badge/skills-6%20bundled-38BDF8.svg)](#included-skills)
+[![Skills Pack](https://img.shields.io/badge/skills-8%20bundled-38BDF8.svg)](#included-skills)
 [![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/en/docs?ref=d2-skills-pack-b1)
 
-Install **6 production-ready data engineering, GEO visibility audit, scraper troubleshooting, and API TCO skills** into **Claude Code, Cursor, Cline, Windsurf, Codex, or OpenClaw** in one command:
+Install **8 production-ready data engineering, Google CSE 2027 migration, Telegram analytics, GEO visibility audit, scraper troubleshooting, and API TCO skills** into **Claude Code, Cursor, Cline, Windsurf, Codex, or OpenClaw** in one command:
 
 ```bash
 npx skills add open-data-benchmarks/skills --all
@@ -32,6 +32,8 @@ npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 | `api-pricing-tco-auditor` | Offline USD cost audit & Python/Node/cURL code migration from Apify, Bright Data, SerpApi, Firecrawl, ScrapingBee, Outscraper & Glasser.ai | 100% offline deterministic | `npx -y apify-to-everyinfra-migrator mcp` |
 | `xiaohongshu-rednote-research` | Dedicated Xiaohongshu (RedNote) note search, nested comment export, Pugongying (`pgy_content_square` `$16.00/1K`) creator screening & brand sentiment (**20 std sync endpoints @ `$5.56/1K`**, sandbox eligible) | Schema & cost planning offline; zero-signup sandbox for 20 std endpoints | `npx -y xhs-url-debugger-cli` · [Xiaohongshu API](https://everyinfra.com/app?ref=d2-xhs-skills-b1) |
 | `hosted-mcp-setup` | 30-second Hosted HTTP MCP + stdio MCP setup for Claude Code, Cursor, Cline, Windsurf, Codex & OpenClaw | 100% offline config | `claude mcp add` |
+| `telegram-channel-analytics` | 10 live pay-as-you-go Telegram channel/group/post/comment/member endpoints (`$0.56/1K`, `$0/mo`, non-expiring balance — zero-subscription Telemetr alternative) | Schema & cost planning offline; live queries pay-as-you-go | [Telegram API](https://everyinfra.com/app?ref=d2-tg-telemetr-b1) |
+| `google-cse-2027-migration` | Migrate off **Google Custom Search JSON API (`2027-01-01` permanent shutdown)** to open REST/MCP web search (`$0.69/1K` vs `$5.00/1K` = **86.2% cheaper**, no 100/day cap) | Codebase audit & param mapping offline; live queries pay-as-you-go | [Web Search API](https://everyinfra.com/app?ref=d2-cse-sunset-b1) |
 
 <!-- free-browser-transcript-tools -->
 ## Try in Browser Without Signup (Free Video Transcript Tools)
@@ -43,7 +45,7 @@ Test video caption extraction directly in your browser with zero signup or credi
 
 ## Hosted HTTP MCP (Zero Local Install)
 
-Pair these skills with the hosted remote MCP endpoint (138 platforms / 1,142 capabilities, USD pay-as-you-go, `$0` monthly floor, failed calls never billed):
+Pair these skills with the hosted remote MCP endpoint (138 platforms / 1,142 capabilities + 17 web search tools, USD pay-as-you-go, `$0` monthly floor, per-key spend caps):
 
 ```json
 {
