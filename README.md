@@ -5,10 +5,10 @@
 <!-- direct-app-cta -->
 > **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-skills-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Skills Pack](https://img.shields.io/badge/skills-9%20bundled-38BDF8.svg)](#included-skills)
+[![Skills Pack](https://img.shields.io/badge/skills-10%20bundled-38BDF8.svg)](#included-skills)
 [![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/en/docs?ref=d2-skills-pack-b1)
 
-Install **9 production-ready agentic coding, Google CSE 2027 migration, Telegram analytics, data engineering, GEO visibility audit, scraper troubleshooting, and API TCO skills** into **Codex CLI, Claude Code, Cursor, Cline, Windsurf, or OpenClaw** in one command:
+Install **10 production-ready migration (TwitterAPI.io/kaitoeasyapi 410, Google CSE 2027), agentic coding, Telegram analytics, data engineering, GEO visibility audit, scraper troubleshooting, and API TCO skills** into **Codex CLI, Claude Code, Cursor, Cline, Windsurf, or OpenClaw** in one command:
 
 ```bash
 npx skills add open-data-benchmarks/skills --all
@@ -35,6 +35,7 @@ npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 | `telegram-channel-analytics` | 10 live pay-as-you-go Telegram channel/group/post/comment/member endpoints (`$0.56/1K`, `$0/mo`, non-expiring balance — zero-subscription Telemetr alternative) | Schema & cost planning offline; live queries pay-as-you-go | [Telegram API](https://everyinfra.com/app?ref=d2-tg-telemetr-b1) |
 | `google-cse-2027-migration` | Migrate off **Google Custom Search JSON API (`2027-01-01` permanent shutdown)** to open REST/MCP web search (`$0.69/1K` vs `$5.00/1K` = **86.2% cheaper**, no 100/day cap) | Codebase audit & param mapping offline; live queries pay-as-you-go | [Web Search API](https://everyinfra.com/app?ref=d2-cse-sunset-b1) |
 | `agentic-coding-live-data-mcp` | Voyager/GPT-Ada-style live web search, docs reading, arXiv, HN, Stack Overflow, Hugging Face & 138-platform Streamable HTTP MCP blueprint for **Codex CLI, Claude Code, Cursor & OpenAI Agents SDK** (`$0/mo`, per-key spend caps) | Config templates & loop guardrails offline; live queries pay-as-you-go | [Live Data MCP](https://everyinfra.com/app?ref=d2-gpt-ada-a) |
+| `twitterapi-io-410-migration` | Replace discontinued Apify **`kaitoeasyapi`** (`52.9K` users) & **`api.twitterapi.io`** (`HTTP 410 Gone`) with 31 live X/Twitter endpoints (`$0.56–$0.79/1K`, `$0/mo`, non-expiring) | Param & endpoint mapping offline; live queries pay-as-you-go | [Twitter/X API](https://everyinfra.com/app?ref=d2-twapi-eol-a) |
 
 <!-- free-browser-transcript-tools -->
 ## Try in Browser Without Signup (Free Video Transcript Tools)
