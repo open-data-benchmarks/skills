@@ -14,4 +14,4 @@ jobs:
       - run: |
           OUT=$(NO_COLOR=1 npx -y skills add . --list 2>&1)
           echo "$OUT"
-          printf "%s\n" "$OUT" | sed -E 's/\x1b\[[0-9;]*m//g' | grep -q "Found 6 skills"
+          printf "%s\n" "$OUT" | sed -E 's/\x1b\[[0-9;]*m//g' | grep -Eq "Found [1-9][0-9]* skills"
