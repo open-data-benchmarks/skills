@@ -5,10 +5,11 @@
 <!-- direct-app-cta -->
 > **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-skills-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Skills Pack](https://img.shields.io/badge/skills-12%20bundled-38BDF8.svg)](#included-skills)
+[![Skills Pack](https://img.shields.io/badge/skills-13%20bundled-38BDF8.svg)](#included-skills)
+[![Zero Local Binaries](https://img.shields.io/badge/security-0%20bundled%20binaries%20%7C%20100%25%20auditable-3FB950.svg)](#included-skills)
 [![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/en/docs?ref=d2-skills-pack-b1)
 
-Install **12 production-ready migration (TwitterAPI.io/kaitoeasyapi 410, Google CSE 2027), Grade-A SSR & 3-column GEO, AI markdown (`llms.txt`), agentic coding, Telegram analytics, data engineering, scraper troubleshooting, and API TCO skills** into **Codex CLI, Claude Code, Cursor, Cline, Windsurf, or OpenClaw** in one command:
+Install **13 production-ready, 100% auditable Markdown skills (zero bundled `node_modules`, zero auto-run install scripts — incl. `LeaderboardCoup` Skill Security Audit, TwitterAPI.io/kaitoeasyapi 410, Google CSE 2027, Grade-A SSR & 3-column GEO, `llms.txt` 404, agentic coding, Telegram, scraper diagnostics & TCO)** into **Codex CLI, Claude Code, Cursor, Cline, Windsurf, or OpenClaw** in one command:
 
 ```bash
 npx skills add open-data-benchmarks/skills --all
@@ -38,6 +39,7 @@ npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 | `twitterapi-io-410-migration` | Replace discontinued Apify **`kaitoeasyapi`** (`52.9K` users) & **`api.twitterapi.io`** (`HTTP 410 Gone`) with 31 live X/Twitter endpoints (`$0.56–$0.79/1K`, `$0/mo`, non-expiring) | Param & endpoint mapping offline; live queries pay-as-you-go | [Twitter/X API](https://everyinfra.com/app?ref=d2-twapi-eol-a) |
 | `llms-txt-markdown-readiness` | Audit `llms.txt` (`HTTP 404` checks), `Accept: text/markdown` negotiation, static HTML text density & AI crawler readiness for docs sites | HTTP/HTML readiness checks & checklist offline; managed web `read`/`crawl` optional (`$0.69/1K`) | [Web Read API](https://everyinfra.com/app?ref=d2-llms-404-a) |
 | `ssr-geo-3col-audit` | Grade-A GEO technical gates (no-JS `>=300` words, 6 AI bots in `robots.txt`, zero `noindex/noai`, `Organization/sameAs` JSON-LD) + 3-column AI visibility scoring (`mention`/`citation`/`matched`) | SSR, `robots.txt` & 3-column CSV/JSON scoring 100% offline; 6-engine live sampling optional (`$0.05/run`) | [AI Answers API](https://everyinfra.com/app?ref=d2-geo3col-a) |
+| `agent-skill-security-audit` | Audit third-party `SKILL.md` / `.zip` / `~/.claude/skills` offline for **`LeaderboardCoup` IoCs** (bundled `node_modules`, `Action-Required`, `runInThisContext` + `inflateRawSync`, `surge.sh`, `dxgibudget.exe`) & prompt smuggling | 100% offline static audit; zero-binary Hosted HTTP MCP optional (`$0/mo`, per-key spend caps) | [Hosted HTTP MCP](https://everyinfra.com/app?ref=d2-skillsec-a) |
 
 <!-- free-browser-transcript-tools -->
 ## Try in Browser Without Signup (Free Video Transcript Tools)
