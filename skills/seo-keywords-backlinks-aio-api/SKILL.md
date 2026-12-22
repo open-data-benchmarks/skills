@@ -1,13 +1,13 @@
 ---
 name: seo-keywords-backlinks-aio-api
-description: "Query all 17 live pay-as-you-go SEO endpoints (Google Ads search volume/CPC/KD/intent, domain ranked keywords with ai_overview_reference, and 2019+ backlinks/referring domains/anchors) with zero monthly subscription ($0/mo)."
+description: "Query 94 Search & SEO capabilities (/market/search-seo) including 17 newly added pay-as-you-go Keyword, Domain (ai_overview_reference), and 2019+ Backlink endpoints plus 17 AI search tools (/api/v1/search) with $0/mo subscription."
 ---
 
-# 17-Endpoint Pay-as-You-Go SEO API (`keywords` · `seo_domains` · `backlinks`)
+# Search & SEO API (`94` Capabilities · `17` New `keywords` / `seo_domains` / `backlinks` Endpoints + `17` AI Search Tools)
 
 Use this skill when an AI agent or SEO engineering pipeline needs **real Google Ads search volume, CPC, keyword difficulty (KD), search intent, Google AI Overview citations (`ai_overview_reference`), and historical backlink graph data (indexed since 2019)**—without paying `$99–$999/mo` fixed SaaS seats or relying on fragile SERP scrapers that lack real volume/backlink indices.
 
-## 1. All 17 Live SEO Endpoints (Verified USD Pay-as-You-Go, `$0/mo` Floor)
+## 1. 17 Newly Added SEO Endpoints Inside the 94-Capability `/market/search-seo` Category (`$0/mo` Floor)
 
 Unified REST (`POST https://api.everyinfra.com/api/v1/social`) and stateless HTTPS Remote MCP (`https://api.everyinfra.com/mcp`, `Authorization: Bearer <KEY>`, per-key USD spend caps) across **145 platforms / 1,201 capabilities / 17 search tools**:
 
