@@ -30,5 +30,5 @@ Also filter out contaminated rows matching `"AI Mode reply for..."` before calcu
 ## 3. Optional Live 6-Engine Sampling
 
 To run live multi-engine AI visibility sampling across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Google AI Mode (**`$0.05/run`**, strictly pay-as-you-go in USD, `$0/mo` subscription, per-key spend caps across 145 platforms / 1,274 data capabilities):
-- Get a pay-as-you-go API key: [EveryInfra Dashboard](https://everyinfra.com/app?ref=d2-geo3col-a)
+- Get a pay-as-you-go API key: [EveryInfra Dashboard](https://everyinfra.com/app?ref=d2-geo3col-a&ui_locales=en)
 - Endpoint: `POST https://api.everyinfra.com/api/v1/social/ai_answers/answer`

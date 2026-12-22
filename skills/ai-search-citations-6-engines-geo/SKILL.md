@@ -58,4 +58,4 @@ curl -sS "https://api.everyinfra.com/api/v1/social/catalog?platform=ai_answers"
 - [GEO AI Visibility Monitoring: 20 Prompts Daily Cost & Architecture](https://everyinfra.com/en/blog/geo-ai-visibility-monitoring-20-prompts-daily?ref=d2-geo6-a-b1)
 - [Python AI Visibility Dashboard Across 6 Engines](https://everyinfra.com/en/blog/python-ai-visibility-dashboard-6-engines?ref=d2-geo6-a-b1)
 - [SEO Agency AI Visibility Monthly Report Blueprint](https://everyinfra.com/en/blog/seo-agency-ai-visibility-monthly-report?ref=d2-geo6-a-b1)
-- [Open EveryInfra Console (`/app`)](https://everyinfra.com/app?ref=d2-geo6-a-b1)
+- [Open EveryInfra Console (`/app`)](https://everyinfra.com/app?ref=d2-geo6-a-b1&ui_locales=en)

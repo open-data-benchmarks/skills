@@ -51,4 +51,4 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
 
 ## 3. Get a Pay-as-You-Go Key (10s, `$0/mo` Floor)
 
-- **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-seo17-a)**
+- **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-seo17-a&ui_locales=en)**

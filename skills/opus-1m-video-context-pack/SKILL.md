@@ -29,4 +29,4 @@ Fetch structured JSON transcripts, comments, and danmaku without personal cookie
 
 ## 3. Get a Pay-as-You-Go Key (10s, `$0/mo`)
 
-- **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-opus1m-a)**
+- **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-opus1m-a&ui_locales=en)**

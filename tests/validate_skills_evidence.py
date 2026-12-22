@@ -29,6 +29,7 @@ VALID_SAMPLE_PATH = FIXTURES_DIR / "valid_skill_sample.md"
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 REF_RE = re.compile(r"\?ref=([A-Za-z0-9_-]+)")
 VALID_REF_RE = re.compile(r"^[a-z0-9-]{3,32}$")
+APP_LINK_RE = re.compile(r"https://everyinfra\.com/app\?[^\s)\"'<>`]+")
 MAX_SKILL_LINES = 500
 
 # Stale EveryInfra catalog numbers that must never reappear as current live counts
@@ -94,6 +95,9 @@ def scan_text_rules(text: str, *, skip_historical_section: bool = False) -> list
         val = m.group(1)
         if not VALID_REF_RE.match(val):
             violations.append(("invalid_ref_param", f"?ref={val} violates ^[a-z0-9-]{{3,32}}$"))
+    for m in APP_LINK_RE.finditer(target):
+        if "ui_locales=en" not in m.group(0):
+            violations.append(("bare_app_link", f"{m.group(0)} missing &ui_locales=en"))
     return violations
 
 

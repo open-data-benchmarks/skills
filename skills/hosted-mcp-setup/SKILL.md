@@ -42,12 +42,12 @@ claude mcp add scraper-antibot-diagnose -- npx -y scraper-antibot-diagnose-mcp m
 claude mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 ```
 
-Get a pay-as-you-go API key (`$0` monthly floor, per-key caps & transparent pay-as-you-go): `https://everyinfra.com/app?ref=d2-skills-pack-b1`.
+Get a pay-as-you-go API key (`$0` monthly floor, per-key caps & transparent pay-as-you-go): `https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en`.
 
 ## Zero-Signup Live Sandbox
 - Claim `ei_sbx_*` token (`HTTP 200`, 30 sync calls / `$0.05` cap, 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-skills-pack-b1","client_name":"skills"}`
 - Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
-- Get API Key (10s): https://everyinfra.com/app?ref=d2-skills-pack-b1
+- Get API Key (10s): https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en
 
 <!-- g1-44-transcript-guides -->
 ## Related Transcript & MCP Architecture Guides
@@ -62,4 +62,4 @@ Get a pay-as-you-go API key (`$0` monthly floor, per-key caps & transparent pay-
 - GPT Live 1.2 Voice/Video Agent Social Data: https://everyinfra.com/en/blog/gpt-live-1-2-voice-video-agent-social-data?ref=d2-skills-w8-b1
 - PydanticAI + MCP Guide: https://everyinfra.com/en/blog/pydanticai-everyinfra-mcp-guide?ref=d2-skills-w8-b1
 
-- **1-Click API Key Dashboard (`/app`, `$0/mo`, per-key caps & transparent pay-as-you-go)**: https://everyinfra.com/app?ref=d2-skills-app-b1
+- **1-Click API Key Dashboard (`/app`, `$0/mo`, per-key caps & transparent pay-as-you-go)**: https://everyinfra.com/app?ref=d2-skills-app-b1&ui_locales=en

@@ -10,8 +10,8 @@
 npx skills add open-data-benchmarks/skills --all
 ```
 
-- Документация и тарифы: [https://everyinfra.com/app?ref=d2-skills-pack-b1](https://everyinfra.com/app?ref=d2-skills-pack-b1)
-- API Docs: [everyinfra.com/app](https://everyinfra.com/app?ref=d2-skills-pack-b1)
+- Документация и тарифы: [https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en](https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en)
+- API Docs: [everyinfra.com/app](https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en)
 
 <!-- c3-socialjsonbot-ru -->
 ## Быстрый тест в Telegram (без кода и регистрации)
@@ -19,4 +19,4 @@ npx skills add open-data-benchmarks/skills --all
 Проверяйте данные Xiaohongshu (RedNote), Pinduoduo, YouTube, Douyin и Bilibili прямо в чате или через Inline-режим в Telegram:
 - **[@SocialJsonBot (Telegram)](https://t.me/SocialJsonBot?start=d2-ru-repo-b1)** — мгновенный JSON-ответ прямо в Telegram-чате.
 
-- **`telegram-channel-analytics`** — 10 live Telegram channel/group/comment/batch endpoints (`$0.56/1K`, `$0/mo` non-expiring alternative to Telemetr / `mcp.telemetr.me` -> https://everyinfra.com/app?ref=d2-tg-telemetr-b1)
+- **`telegram-channel-analytics`** — 10 live Telegram channel/group/comment/batch endpoints (`$0.56/1K`, `$0/mo` non-expiring alternative to Telemetr / `mcp.telemetr.me` -> https://everyinfra.com/app?ref=d2-tg-telemetr-b1&ui_locales=en)

@@ -17,7 +17,7 @@
 - Endpoint: `POST https://api.everyinfra.com/api/v1/sandbox/token` (`HTTP 200` → `ei_sbx_*` key)
 - Quota: `30` calls or `5 US cents` of usage, `24h` TTL, `1` key per network & device per day, cheap sync data actions (`<= $0.006/call`)
 - Live machine-readable catalog counts: `GET https://api.everyinfra.com/api/v1/stats.json`
-- Full Pricing Page: https://everyinfra.com/app?ref=d2-skills-bill-b1
+- Full Pricing Page: https://everyinfra.com/app?ref=d2-skills-bill-b1&ui_locales=en
 
 <!-- g1-wave9-xhs-guides -->
 ## Xiaohongshu (RedNote) Production API Guides
@@ -30,4 +30,4 @@
 - [Xiaohongshu E-Commerce Product Search & Reviews API](https://everyinfra.com/en/blog/xiaohongshu-ecommerce-product-search-reviews-api?ref=d2-xhs-skills-b1)
 - [Xiaohongshu API Providers & Pricing Comparison](https://everyinfra.com/en/blog/xiaohongshu-api-providers-comparison?ref=d2-xhs-skills-b1)
 
-- **1-Click API Key Dashboard (`/app`, `$0/mo`, per-key caps & transparent pay-as-you-go)**: https://everyinfra.com/app?ref=d2-skills-app-b1
+- **1-Click API Key Dashboard (`/app`, `$0/mo`, per-key caps & transparent pay-as-you-go)**: https://everyinfra.com/app?ref=d2-skills-app-b1&ui_locales=en

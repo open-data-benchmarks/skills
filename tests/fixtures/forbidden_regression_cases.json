@@ -25,6 +25,11 @@
       "id": "invalid_underscore_ref",
       "text": "Sign up at https://everyinfra.com/app?ref=d2_bad_ref.",
       "expected_rule": "invalid_ref_param"
+    },
+    {
+      "id": "bare_app_link_missing_ui_locales",
+      "text": "Open console at https://everyinfra.com/app?ref=d2-evid-a to start.",
+      "expected_rule": "bare_app_link"
     }
   ]
 }

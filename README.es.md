@@ -10,5 +10,5 @@ Paquete 5-en-1 de Agent Skills para Claude Code, Cursor, Cline, Codex y OpenClaw
 npx skills add open-data-benchmarks/skills --all
 ```
 
-- Documentación y precios: [https://everyinfra.com/app?ref=d2-skills-pack-b1](https://everyinfra.com/app?ref=d2-skills-pack-b1)
-- API Docs: [everyinfra.com/app](https://everyinfra.com/app?ref=d2-skills-pack-b1)
+- Documentación y precios: [https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en](https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en)
+- API Docs: [everyinfra.com/app](https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en)
