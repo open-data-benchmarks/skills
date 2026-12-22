@@ -1,0 +1,30 @@
+{
+  "description": "Negative regression test cases that tests/validate_skills_evidence.py MUST reject.",
+  "cases": [
+    {
+      "id": "stale_platform_count_139",
+      "text": "Collect structured public data across 139 platforms and 1,151 capabilities.",
+      "expected_rule": "stale_catalog_count"
+    },
+    {
+      "id": "stale_capability_count_1269",
+      "text": "EveryInfra provides 145 platforms / 1,269 data capabilities.",
+      "expected_rule": "stale_catalog_count"
+    },
+    {
+      "id": "forbidden_prepaid_link",
+      "text": "Buy packs at https://everyinfra.com/en/prepaid?ref=d2-evid-a.",
+      "expected_rule": "forbidden_copy"
+    },
+    {
+      "id": "forbidden_failed_calls_zero",
+      "text": "Pay-as-you-go USD with failed calls $0 across all async jobs.",
+      "expected_rule": "forbidden_copy"
+    },
+    {
+      "id": "invalid_underscore_ref",
+      "text": "Sign up at https://everyinfra.com/app?ref=d2_bad_ref.",
+      "expected_rule": "invalid_ref_param"
+    }
+  ]
+}

@@ -44,5 +44,5 @@ Allow: /
 
 ## 4. Optional Live 6-Engine Citation Sampling
 
-Once `robots.txt` allows AI search crawlers, measure actual **citation share** across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview & Google AI Mode via **Stateless Hosted HTTPS MCP** (`POST https://api.everyinfra.com/mcp`, `Authorization: Bearer`, per-key USD spend caps, `$0/mo` subscription, `$0.05/run` across **145 platforms / 1,269 data capabilities**):
+Once `robots.txt` allows AI search crawlers, measure actual **citation share** across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview & Google AI Mode via **Stateless Hosted HTTPS MCP** (`POST https://api.everyinfra.com/mcp`, `Authorization: Bearer`, per-key USD spend caps, `$0/mo` subscription, `$0.05/run` across **145 platforms / 1,274 data capabilities**):
 - Create a spend-capped key: [EveryInfra Dashboard](https://everyinfra.com/app?ref=d2-robots22-a)
