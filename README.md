@@ -21,14 +21,14 @@ Or install a single skill:
 npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 ```
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 145 platforms / 1,201 capabilities.
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 145 platforms / 1,269 capabilities.
 
 ## Included Skills
 
 | Skill | What It Does | Works Offline ($0)? | Companion MCP / CLI |
 |---|---|---|---|
 | `ai-visibility-geo-audit` | 6-engine AI Visibility & GEO Audit (`$0.05` vs `$0.195` on Glasser.ai = **3.9× cheaper**; 30×6 = `$0.225`), `Named vs Named First`, Citation URL Leaderboard & Free Top-3 Hit List | Prompt matrix, scorer & TCO offline; live 6-engine optional | `npx -y ai-visibility-geo-audit mcp` |
-| `social-data-collection` | Structured data extraction across **145 platforms / 1,201 capabilities** (TikTok, Instagram, Xiaohongshu, Douyin, X, YouTube, LinkedIn, Amazon, Google Maps & Search) via 1 key or Hosted HTTP MCP | Schema & routing offline; live queries pay-as-you-go | Hosted HTTP MCP (`https://api.everyinfra.com/mcp`) |
+| `social-data-collection` | Structured data extraction across **145 platforms / 1,269 capabilities** (TikTok, Instagram, Xiaohongshu, Douyin, X, YouTube, LinkedIn, Amazon, Google Maps & Search) via 1 key or Hosted HTTP MCP | Schema & routing offline; live queries pay-as-you-go | Hosted HTTP MCP (`https://api.everyinfra.com/mcp`) |
 | `scraper-error-diagnostics` | Local triage for `403/429/461/999`, Cloudflare Turnstile, DataDome, `xsec_token`, TikTok `2483`/`X-Bogus`, Instagram `OAuthException`, TikHub & RapidAPI throttling | 100% offline deterministic | `npx -y scraper-antibot-diagnose-mcp mcp` |
 | `api-pricing-tco-auditor` | Offline USD cost audit & Python/Node/cURL code migration from Apify, Bright Data, SerpApi, Firecrawl, ScrapingBee, Outscraper & Glasser.ai | 100% offline deterministic | `npx -y apify-to-everyinfra-migrator mcp` |
 | `xiaohongshu-rednote-research` | Dedicated Xiaohongshu (RedNote) note search, nested comment export, Pugongying (`pgy_content_square` `$16.00/1K`) creator screening & brand sentiment (**20 std sync endpoints @ `$5.56/1K`**, sandbox eligible) | Schema & cost planning offline; zero-signup sandbox for 20 std endpoints | `npx -y xhs-url-debugger-cli` · [Xiaohongshu API](https://everyinfra.com/app?ref=d2-xhs-skills-b1) |
@@ -45,6 +45,8 @@ npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 | `geo-ai-readiness-audit` | **5-Dimension GEO AI Readiness Audit** (`robots.txt` AI crawlers + `/llms.txt` + JSON-LD entity graph + SSR HTML/Text ratio `>=300` words + canonical/meta-robots hygiene) scored `0–100` (Grades A–F) | All 5 dimensions 100% offline deterministic; live 6-engine citation verification optional (`$0.05/run`) | [AI Answers API](https://everyinfra.com/app?ref=d2-geo-cli-a) |
 | `opus-1m-video-context-pack` | Pack 50–200 YouTube, TikTok, Bilibili (`subtitles`/`transcript`/`danmaku`/`comments`) & Douyin transcripts into one **Opus 5.6 / Sonnet 5.6 `1M`-context** JSON bundle with USD budget math | SRT/VTT dedup & budget math 100% offline; live extraction `$0.56–$0.79/1K` | [Get API Key (`/app`)](https://everyinfra.com/app?ref=d2-opus1m-a) |
 | `seo-keywords-backlinks-aio-api` | **94 Search & SEO capabilities** (`/market/search-seo`, incl. **17 newly added** `keywords` Google Ads volume/CPC/KD/intent, `seo_domains` with **`ai_overview_reference`**, & `backlinks` 2019+ index; plus **17 AI search tools**; `$0/mo`) | Endpoint routing & TCO math 100% offline; live queries `$0.021–$0.224/call` | [Get API Key (`/app`)](https://everyinfra.com/app?ref=d2-seo17-a) |
+| `playwright-crawlee-403-antibot-fallback` | Diagnose Playwright Stealth / Crawlee Python / Cloudflare 403 / TLS fingerprint blocks & fall back cleanly to managed 145-platform / 1,269-capability API (`$0.56/1K`, `$0/mo`) | Offline 5-point triage & `scraper-antibot-diagnose-mcp` CLI; live extraction pay-as-you-go | [Anti-Bot Fallback (`/app`)](https://everyinfra.com/app?ref=d2-antibot-a-b1) |
+| `ai-search-citations-6-engines-geo` | Track brand mentions & clickable citations across 6 AI engines (ChatGPT, Perplexity, Gemini, Claude, Copilot, Google AIO) via **94** `/market/search-seo` capabilities + **17** AI search tools (replacing `$99–$499/mo` GEO SaaS) | Offline 3-column scoring & budget math; live 6-engine queries pay-as-you-go | [6-Engine GEO (`/app`)](https://everyinfra.com/app?ref=d2-geo6-a-b1) |
 
 <!-- free-browser-transcript-tools -->
 ## Try in Browser Without Signup (Free Video Transcript Tools)
@@ -56,7 +58,7 @@ Test video caption extraction directly in your browser with zero signup or credi
 
 ## Hosted HTTP MCP (Zero Local Install)
 
-Pair these skills with the hosted remote MCP endpoint (145 platforms / 1,201 capabilities + 17 web search tools, USD pay-as-you-go, `$0` monthly floor, per-key spend caps):
+Pair these skills with the hosted remote MCP endpoint (145 platforms / 1,269 capabilities + 17 web search tools, USD pay-as-you-go, `$0` monthly floor, per-key spend caps):
 
 ```json
 {
