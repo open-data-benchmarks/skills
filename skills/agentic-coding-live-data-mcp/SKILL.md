@@ -1,6 +1,6 @@
 ---
 name: agentic-coding-live-data-mcp
-description: Equip Codex CLI, Claude Code, Cursor, and OpenAI Agents SDK with Voyager/GPT-Ada-grade live web search, docs reading, arXiv, Hacker News, Stack Overflow, Hugging Face & 139-platform structured data over Streamable HTTP MCP ($0/mo, per-key spend caps).
+description: Equip Codex CLI, Claude Code, Cursor, and OpenAI Agents SDK with Voyager/GPT-Ada-grade live web search, docs reading, arXiv, Hacker News, Stack Overflow, Hugging Face & 145-platform structured data over Streamable HTTP MCP ($0/mo, per-key spend caps).
 ---
 
 # Agentic Coding Live Data & Search MCP (Codex / Claude Code / OpenAI Agents)
