@@ -7,7 +7,7 @@ description: Configure Hosted HTTP MCP (https://api.everyinfra.com/mcp) and zero
 
 Use this skill to wire EveryInfra Hosted HTTP MCP or Open Data Benchmarks zero-key local MCP tools into any MCP-compatible AI agent.
 
-## 1. Hosted HTTP MCP (Zero Local Dependencies · 138 Platforms / 1,142 Capabilities)
+## 1. Hosted HTTP MCP (Zero Local Dependencies · 139 Platforms / 1,151 Capabilities)
 
 ### Claude Code
 ```bash
@@ -42,12 +42,12 @@ claude mcp add scraper-antibot-diagnose -- npx -y scraper-antibot-diagnose-mcp m
 claude mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 ```
 
-Get a pay-as-you-go API key (`$0` monthly floor, per-key caps & transparent pay-as-you-go): `https://everyinfra.com/en/pricing?ref=d2-skills-pack-b1`.
+Get a pay-as-you-go API key (`$0` monthly floor, per-key caps & transparent pay-as-you-go): `https://everyinfra.com/app?ref=d2-skills-pack-b1`.
 
 ## Zero-Signup Live Sandbox
 - Claim `ei_sbx_*` token (`HTTP 200`, 30 sync calls / `$0.05` cap, 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-skills-pack-b1","client_name":"skills"}`
 - Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
-- Docs: https://everyinfra.com/en/docs
+- Get API Key (10s): https://everyinfra.com/app?ref=d2-skills-pack-b1
 
 <!-- g1-44-transcript-guides -->
 ## Related Transcript & MCP Architecture Guides

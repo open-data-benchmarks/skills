@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Skills Pack](https://img.shields.io/badge/skills-16%20bundled-38BDF8.svg)](#included-skills)
 [![Zero Local Binaries](https://img.shields.io/badge/security-0%20bundled%20binaries%20%7C%20100%25%20auditable-3FB950.svg)](#included-skills)
-[![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/en/docs?ref=d2-skills-pack-b1)
+[![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/app?ref=d2-skills-pack-b1)
 
 Install **16 production-ready, 100% auditable Markdown skills (zero bundled `node_modules`, zero auto-run install scripts — incl. 5-Dimension GEO AI Readiness Audit, RFC 9309 22-Bot AI Crawler Audit, Claude 5.6 MCP Cost Auditor, `LeaderboardCoup` Skill Security Audit, TwitterAPI.io/kaitoeasyapi 410, Google CSE 2027, Grade-A SSR & 3-column GEO, `llms.txt` 404, agentic coding, Telegram, scraper diagnostics & TCO)** into **Codex CLI, Claude Code, Cursor, Cline, Windsurf, or OpenClaw** in one command:
 
@@ -28,14 +28,14 @@ npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 | Skill | What It Does | Works Offline ($0)? | Companion MCP / CLI |
 |---|---|---|---|
 | `ai-visibility-geo-audit` | 6-engine AI Visibility & GEO Audit (`$0.05` vs `$0.195` on Glasser.ai = **3.9× cheaper**; 30×6 = `$0.225`), `Named vs Named First`, Citation URL Leaderboard & Free Top-3 Hit List | Prompt matrix, scorer & TCO offline; live 6-engine optional | `npx -y ai-visibility-geo-audit mcp` |
-| `social-data-collection` | Structured data extraction across **138 platforms / 1,142 capabilities** (TikTok, Instagram, Xiaohongshu, Douyin, X, YouTube, LinkedIn, Amazon, Google Maps & Search) via 1 key or Hosted HTTP MCP | Schema & routing offline; live queries pay-as-you-go | Hosted HTTP MCP (`https://api.everyinfra.com/mcp`) |
+| `social-data-collection` | Structured data extraction across **139 platforms / 1,151 capabilities** (TikTok, Instagram, Xiaohongshu, Douyin, X, YouTube, LinkedIn, Amazon, Google Maps & Search) via 1 key or Hosted HTTP MCP | Schema & routing offline; live queries pay-as-you-go | Hosted HTTP MCP (`https://api.everyinfra.com/mcp`) |
 | `scraper-error-diagnostics` | Local triage for `403/429/461/999`, Cloudflare Turnstile, DataDome, `xsec_token`, TikTok `2483`/`X-Bogus`, Instagram `OAuthException`, TikHub & RapidAPI throttling | 100% offline deterministic | `npx -y scraper-antibot-diagnose-mcp mcp` |
 | `api-pricing-tco-auditor` | Offline USD cost audit & Python/Node/cURL code migration from Apify, Bright Data, SerpApi, Firecrawl, ScrapingBee, Outscraper & Glasser.ai | 100% offline deterministic | `npx -y apify-to-everyinfra-migrator mcp` |
 | `xiaohongshu-rednote-research` | Dedicated Xiaohongshu (RedNote) note search, nested comment export, Pugongying (`pgy_content_square` `$16.00/1K`) creator screening & brand sentiment (**20 std sync endpoints @ `$5.56/1K`**, sandbox eligible) | Schema & cost planning offline; zero-signup sandbox for 20 std endpoints | `npx -y xhs-url-debugger-cli` · [Xiaohongshu API](https://everyinfra.com/app?ref=d2-xhs-skills-b1) |
 | `hosted-mcp-setup` | 30-second Hosted HTTP MCP + stdio MCP setup for Claude Code, Cursor, Cline, Windsurf, Codex & OpenClaw | 100% offline config | `claude mcp add` |
 | `telegram-channel-analytics` | 10 live pay-as-you-go Telegram channel/group/post/comment/member endpoints (`$0.56/1K`, `$0/mo`, non-expiring balance — zero-subscription Telemetr alternative) | Schema & cost planning offline; live queries pay-as-you-go | [Telegram API](https://everyinfra.com/app?ref=d2-tg-telemetr-b1) |
 | `google-cse-2027-migration` | Migrate off **Google Custom Search JSON API (`2027-01-01` permanent shutdown)** to open REST/MCP web search (`$0.69/1K` vs `$5.00/1K` = **86.2% cheaper**, no 100/day cap) | Codebase audit & param mapping offline; live queries pay-as-you-go | [Web Search API](https://everyinfra.com/app?ref=d2-cse-sunset-b1) |
-| `agentic-coding-live-data-mcp` | Voyager/GPT-Ada-style live web search, docs reading, arXiv, HN, Stack Overflow, Hugging Face & 138-platform Streamable HTTP MCP blueprint for **Codex CLI, Claude Code, Cursor & OpenAI Agents SDK** (`$0/mo`, per-key spend caps) | Config templates & loop guardrails offline; live queries pay-as-you-go | [Live Data MCP](https://everyinfra.com/app?ref=d2-gpt-ada-a) |
+| `agentic-coding-live-data-mcp` | Voyager/GPT-Ada-style live web search, docs reading, arXiv, HN, Stack Overflow, Hugging Face & 139-platform Streamable HTTP MCP blueprint for **Codex CLI, Claude Code, Cursor & OpenAI Agents SDK** (`$0/mo`, per-key spend caps) | Config templates & loop guardrails offline; live queries pay-as-you-go | [Live Data MCP](https://everyinfra.com/app?ref=d2-gpt-ada-a) |
 | `twitterapi-io-410-migration` | Replace discontinued Apify **`kaitoeasyapi`** (`52.9K` users) & **`api.twitterapi.io`** (`HTTP 410 Gone`) with 31 live X/Twitter endpoints (`$0.56–$0.79/1K`, `$0/mo`, non-expiring) | Param & endpoint mapping offline; live queries pay-as-you-go | [Twitter/X API](https://everyinfra.com/app?ref=d2-twapi-eol-a) |
 | `llms-txt-markdown-readiness` | Audit `llms.txt` (`HTTP 404` checks), `Accept: text/markdown` negotiation, static HTML text density & AI crawler readiness for docs sites | HTTP/HTML readiness checks & checklist offline; managed web `read`/`crawl` optional (`$0.69/1K`) | [Web Read API](https://everyinfra.com/app?ref=d2-llms-404-a) |
 | `ssr-geo-3col-audit` | Grade-A GEO technical gates (no-JS `>=300` words, 6 AI bots in `robots.txt`, zero `noindex/noai`, `Organization/sameAs` JSON-LD) + 3-column AI visibility scoring (`mention`/`citation`/`matched`) | SSR, `robots.txt` & 3-column CSV/JSON scoring 100% offline; 6-engine live sampling optional (`$0.05/run`) | [AI Answers API](https://everyinfra.com/app?ref=d2-geo3col-a) |
@@ -54,7 +54,7 @@ Test video caption extraction directly in your browser with zero signup or credi
 
 ## Hosted HTTP MCP (Zero Local Install)
 
-Pair these skills with the hosted remote MCP endpoint (138 platforms / 1,142 capabilities + 17 web search tools, USD pay-as-you-go, `$0` monthly floor, per-key spend caps):
+Pair these skills with the hosted remote MCP endpoint (139 platforms / 1,151 capabilities + 17 web search tools, USD pay-as-you-go, `$0` monthly floor, per-key spend caps):
 
 ```json
 {
@@ -70,7 +70,7 @@ Pair these skills with the hosted remote MCP endpoint (138 platforms / 1,142 cap
 }
 ```
 
-Get a pay-as-you-go API key (`$0` monthly commitment): [everyinfra.com/en/pricing](https://everyinfra.com/app?ref=d2-skills-pack-b1).
+Get a pay-as-you-go API key (`$0` monthly commitment): [everyinfra.com/app](https://everyinfra.com/app?ref=d2-skills-pack-b1).
 
 ## Zero-Signup Live Sandbox (30 Free Calls · No Credit Card)
 
@@ -91,7 +91,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
 curl -sS https://api.everyinfra.com/api/v1/stats.json
 ```
 
-- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/en/docs?ref=d2-skills-pack-b1](https://everyinfra.com/en/docs?ref=d2-skills-pack-b1)
+- Full API Docs: [everyinfra.com/app](https://everyinfra.com/app?ref=d2-skills-pack-b1) · Vertical Pricing: [https://everyinfra.com/app?ref=d2-skills-pack-b1](https://everyinfra.com/app?ref=d2-skills-pack-b1)
 
 ## Security & Privacy
 See [SECURITY.md](./SECURITY.md). All offline skills make zero network calls and never log or transmit credentials.

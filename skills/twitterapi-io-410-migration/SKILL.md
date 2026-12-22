@@ -20,7 +20,7 @@ Use this skill ONLY when an agent or developer needs to replace discontinued `ap
 | `/twitter/user/followings?userName=...` | `following_list` | `username` | `$0.56 / 1K` |
 | Trends / Discovery | `trending` | *(none)* | `$0.56 / 1K` |
 
-31 live Twitter/X endpoints in total (`$0/mo` subscription, non-expiring balance, per-key USD spend caps, same key works with Remote MCP `https://api.everyinfra.com/mcp`) — [Get API Key](https://everyinfra.com/app?ref=d2-twapi-eol-a) · [Docs](https://everyinfra.com/en/docs?ref=d2-twapi-eol-a).
+31 live Twitter/X endpoints in total (`$0/mo` subscription, non-expiring balance, per-key USD spend caps, same key works with Remote MCP `https://api.everyinfra.com/mcp`) — [Get API Key](https://everyinfra.com/app?ref=d2-twapi-eol-a).
 
 ## Drop-In Replacement (cURL & Python)
 

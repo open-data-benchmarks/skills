@@ -24,7 +24,7 @@ Long-context agent sessions (`1M` token window) amplify **every redundant MCP to
    - Fetching pre-structured JSON via a dedicated data API (`$0.56–$0.69` per 1,000 calls = **`$0.00056–$0.00069` per call**) slashes data-ingestion cost by **>99%** while keeping context clean.
 3. **Eliminate Local Script Risk & Runaway Loops**:
    - Prefer **Stateless Hosted HTTPS MCP** (`POST https://everyinfra.com/mcp` or `https://api.everyinfra.com/mcp`) authenticated via a scoped `Authorization: Bearer <EVERYINFRA_API_KEY>` header.
-   - Set **per-key USD spend caps** in the dashboard (`$0/mo` subscription, USD pay-as-you-go from `$0.56/1K`, non-expiring balance across **138 platforms / 1,142 capabilities + 17 web search tools**).
+   - Set **per-key USD spend caps** in the dashboard (`$0/mo` subscription, USD pay-as-you-go from `$0.56/1K`, non-expiring balance across **139 platforms / 1,151 capabilities + 17 web search tools**).
 
 ## 3. Configure Stateless Hosted HTTPS MCP with Spend Caps
 

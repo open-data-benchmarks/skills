@@ -1,4 +1,4 @@
-# Transparent Pay-As-You-Go USD Billing — 138 platforms / 1,142 capabilities
+# Transparent Pay-As-You-Go USD Billing — 139 platforms / 1,151 capabilities
 
 > **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go, balance never expires).**
 
@@ -17,7 +17,7 @@
 - Endpoint: `POST https://api.everyinfra.com/api/v1/sandbox/token` (`HTTP 200` → `ei_sbx_*` key)
 - Quota: `30` calls or `5 US cents` of usage, `24h` TTL, `1` key per network & device per day, cheap sync data actions (`<= $0.006/call`)
 - Live machine-readable catalog counts: `GET https://api.everyinfra.com/api/v1/stats.json`
-- Full Pricing Page: https://everyinfra.com/en/pricing?ref=d2-skills-bill-b1
+- Full Pricing Page: https://everyinfra.com/app?ref=d2-skills-bill-b1
 
 <!-- g1-wave9-xhs-guides -->
 ## Xiaohongshu (RedNote) Production API Guides

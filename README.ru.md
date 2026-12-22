@@ -11,7 +11,7 @@ npx skills add open-data-benchmarks/skills --all
 ```
 
 - Документация и тарифы: [https://everyinfra.com/app?ref=d2-skills-pack-b1](https://everyinfra.com/app?ref=d2-skills-pack-b1)
-- API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs)
+- API Docs: [everyinfra.com/app](https://everyinfra.com/app?ref=d2-skills-pack-b1)
 
 <!-- c3-socialjsonbot-ru -->
 ## Быстрый тест в Telegram (без кода и регистрации)
