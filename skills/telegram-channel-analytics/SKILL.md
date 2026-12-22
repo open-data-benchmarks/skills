@@ -9,7 +9,7 @@ Use this skill when an agent needs structured Telegram channel posts, post detai
 
 ## Why Pay-As-You-Go vs Monthly Telegram Analytics SaaS (`Telemetr` / `mcp.telemetr.me`)
 - **Monthly SaaS (`Telemetr` / `TGStat`)**: Fixed monthly fee whether you query 50 channels or 5,000; unused monthly limits expire at cycle end.
-- **EveryInfra Telegram API (`10` live sync endpoints)**: **`$0/mo`**, top-up balance **never expires**, per-key spend caps, **9/10 endpoints at `$0.56 / 1K`** (`post_detail` `$0.81 / 1K`) — [Get API Key](https://everyinfra.com/app?ref=d2-tg-telemetr-b1) · [Docs](https://everyinfra.com/en/docs?ref=d2-tg-telemetr-b1).
+- **EveryInfra Telegram API (`10` live sync endpoints)**: **`$0/mo`**, top-up balance **never expires**, per-key spend caps, **9/10 endpoints at `$0.56 / 1K`** (`post_detail` `$0.81 / 1K`) — [Get API Key](https://everyinfra.com/app?ref=d2-tg-telemetr-b1).
 
 ## Live Verified Telegram Endpoints (`POST https://api.everyinfra.com/api/v1/social/telegram/<action>`)
 
