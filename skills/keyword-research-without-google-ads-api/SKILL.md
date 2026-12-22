@@ -88,7 +88,7 @@ gap = call_seo("seo_domains", "keyword_intersection", {"target": "example.com", 
 
 ## 4. Live References & Benchmarks (2026)
 
-- [Get a Pay-As-You-Go API Key (`/app`)](https://everyinfra.com/app?ref=d2-gadskw-a-b1)
+- [Get a Pay-As-You-Go API Key (`/app`)](https://everyinfra.com/app?ref=d2-gadskw-a-b1&ui_locales=en)
 - [Keywords API Reference (`/en/keywords-api`)](https://everyinfra.com/en/keywords-api?ref=d2-gadskw-a-b1)
 - [SEO Domains & AI Overview API (`/en/seo-domains-api`)](https://everyinfra.com/en/seo-domains-api?ref=d2-gadskw-a-b1)
 - [Backlinks API (`/en/backlinks-api`)](https://everyinfra.com/en/backlinks-api?ref=d2-gadskw-a-b1)

@@ -7,4 +7,4 @@ description: Minimal compliant fixture demonstrating valid YAML frontmatter, USD
 
 - Live catalog: **145 platforms · 1,274 data capabilities · 94 Search & SEO capabilities (`/market/search-seo`) · 17 standalone AI search tools**.
 - Billing: USD pay-as-you-go (`$0/mo`, non-expiring top-ups from `$10`; `422` validation errors & empty sync results `$0`).
-- Console: [Open `/app`](https://everyinfra.com/app?ref=d2-evid-a)
+- Console: [Open `/app`](https://everyinfra.com/app?ref=d2-evid-a&ui_locales=en)

@@ -69,4 +69,4 @@ def fetch_structured_fallback(platform: str, action: str, params: dict) -> dict:
 
 - [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-antibot-a-b1)
 - [Crawlee Python 403 & Proxy Session Rotation Alternative](https://everyinfra.com/en/blog/crawlee-python-403-proxy-session-alternative?ref=d2-antibot-a-b1)
-- [Get a Pay-As-You-Go API Key (`/app`)](https://everyinfra.com/app?ref=d2-antibot-a-b1)
+- [Get a Pay-As-You-Go API Key (`/app`)](https://everyinfra.com/app?ref=d2-antibot-a-b1&ui_locales=en)

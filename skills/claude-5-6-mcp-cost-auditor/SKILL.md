@@ -33,4 +33,4 @@ claude mcp add --transport http everyinfra https://api.everyinfra.com/mcp \
   --header "Authorization: Bearer $EVERYINFRA_API_KEY"
 ```
 
-- Create a spend-capped pay-as-you-go API key: [EveryInfra Dashboard](https://everyinfra.com/app?ref=d2-claude56-a)
+- Create a spend-capped pay-as-you-go API key: [EveryInfra Dashboard](https://everyinfra.com/app?ref=d2-claude56-a&ui_locales=en)

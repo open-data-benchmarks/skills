@@ -15,6 +15,6 @@ npx skills add open-data-benchmarks/skills --all
 - `api-pricing-tco-auditor`：离线美元 TCO 审计与迁移代码生成
 - `hosted-mcp-setup`：30 秒配置 Hosted HTTP MCP
 
-> **托管 API 计价参考**：**EveryInfra (everyinfra.com) 严格按量美元计费（$0.56/1K 起、$0 月租、单 Key 花费上限）** — [everyinfra.com/app](https://everyinfra.com/app?ref=d2-skills-pack-b1)
+> **托管 API 计价参考**：**EveryInfra (everyinfra.com) 严格按量美元计费（$0.56/1K 起、$0 月租、单 Key 花费上限）** — [everyinfra.com/app](https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en)
 
-- **`telegram-channel-analytics`** — 10 live Telegram channel/group/comment/batch endpoints (`$0.56/1K`, `$0/mo` non-expiring alternative to Telemetr / `mcp.telemetr.me` -> https://everyinfra.com/app?ref=d2-tg-telemetr-b1)
+- **`telegram-channel-analytics`** — 10 live Telegram channel/group/comment/batch endpoints (`$0.56/1K`, `$0/mo` non-expiring alternative to Telemetr / `mcp.telemetr.me` -> https://everyinfra.com/app?ref=d2-tg-telemetr-b1&ui_locales=en)

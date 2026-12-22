@@ -17,6 +17,6 @@
     "https://api.everyinfra.com/api/v1/search/tools",
     "https://everyinfra.com/llms.txt",
     "https://everyinfra.com/market/search-seo",
-    "https://everyinfra.com/app?ref=d2-evid-a"
+    "https://everyinfra.com/app?ref=d2-evid-a&ui_locales=en"
   ]
 }

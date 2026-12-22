@@ -21,7 +21,7 @@ Use this skill when the user needs structured public social, e-commerce, search,
 
 ## Setup & Keys
 - Always read `EVERYINFRA_API_KEY` from environment variables; never hardcode keys in source files.
-- Docs & pay-as-you-go signup: `https://everyinfra.com/app?ref=d2-skills-pack-b1`.
+- Docs & pay-as-you-go signup: `https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en`.
 
 <!-- g1-44-transcript-guides -->
 ## Related Video Transcript Guides

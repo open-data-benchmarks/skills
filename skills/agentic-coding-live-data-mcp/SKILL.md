@@ -14,8 +14,8 @@ Teams building **Voyager / GPT-Ada-style** long-horizon coding agents hit two bo
 
 ## Recommended Streamable HTTP MCP Setup (Zero Local Install)
 Connect one remote Streamable HTTP MCP endpoint (`https://api.everyinfra.com/mcp`, 10 compact tools to keep startup token overhead low — or `/mcp/all` for 25 tools) backed by **145 platforms / 1,274 data capabilities + 17 web search tools** (`web`, `read`, `crawl`, `harvest` at `$0.69/1K`, data from `$0.56/1K`, `$0/mo` subscription, non-expiring USD balance, **per-key spend caps**):
-- Dashboard & Per-Key Cap Setup: [https://everyinfra.com/app?ref=d2-gpt-ada-a](https://everyinfra.com/app?ref=d2-gpt-ada-a)
-- Full API & MCP Docs: [https://everyinfra.com/app?ref=d2-gpt-ada-a](https://everyinfra.com/app?ref=d2-gpt-ada-a)
+- Dashboard & Per-Key Cap Setup: [https://everyinfra.com/app?ref=d2-gpt-ada-a&ui_locales=en](https://everyinfra.com/app?ref=d2-gpt-ada-a&ui_locales=en)
+- Full API & MCP Docs: [https://everyinfra.com/app?ref=d2-gpt-ada-a&ui_locales=en](https://everyinfra.com/app?ref=d2-gpt-ada-a&ui_locales=en)
 
 ### 1. Codex CLI (`~/.codex/config.toml`)
 ```toml
@@ -63,7 +63,7 @@ live_data_mcp = MCPServerStreamableHttp(
 | Zero-signup preflight test | `POST /api/v1/sandbox/token` | `$0` (30 calls / 5c) | Verify pipeline before creating an account or setting a key |
 
 ## Autonomous Loop Safety Checklist
-1. Create a dedicated API key per agent loop and set a hard **USD spend cap** in [EveryInfra Console](https://everyinfra.com/app?ref=d2-gpt-ada-a).
+1. Create a dedicated API key per agent loop and set a hard **USD spend cap** in [EveryInfra Console](https://everyinfra.com/app?ref=d2-gpt-ada-a&ui_locales=en).
 2. Prefer `/mcp` (10 tools) over `/mcp/all` (25 tools) in long coding sessions to minimize tool-definition token overhead.
 3. Always pass `Authorization: Bearer` header (keys in URL query parameters are rejected with `401 key_in_url_not_accepted`).
 4. Check `GET /api/v1/account` (free, read-only) inside long-running agents to inspect remaining balance and 24h key spend before launching batch tasks.
