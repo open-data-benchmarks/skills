@@ -1,0 +1,22 @@
+{
+  "verified_at_sgt": "2026-12-23 02:37 SGT",
+  "verified_at_utc": "2026-12-22 18:37 UTC",
+  "expected_skill_count": 21,
+  "live_catalog": {
+    "platforms": 145,
+    "data_capabilities": 1274,
+    "search_seo_vertical_capabilities": 94,
+    "standalone_ai_search_tools": 17,
+    "eventbrite_actions": 6,
+    "min_price_per_1k_usd": 0.56,
+    "min_topup_usd": 10,
+    "monthly_subscription_usd": 0
+  },
+  "canonical_sources": [
+    "https://api.everyinfra.com/api/v1/social/catalog?compact=1",
+    "https://api.everyinfra.com/api/v1/search/tools",
+    "https://everyinfra.com/llms.txt",
+    "https://everyinfra.com/market/search-seo",
+    "https://everyinfra.com/app?ref=d2-evid-a"
+  ]
+}

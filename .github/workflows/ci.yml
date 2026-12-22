@@ -9,9 +9,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Run automated evidence, inventory & supply-chain gate
+        run: python3 tests/validate_skills_evidence.py --strict
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
-      - run: |
+      - name: Verify skills.sh CLI discovery
+        run: |
           OUT=$(NO_COLOR=1 npx -y skills add . --list 2>&1)
           echo "$OUT"
-          printf "%s\n" "$OUT" | sed -E 's/\x1b\[[0-9;]*m//g' | grep -Eq "Found [1-9][0-9]* skills"
+          printf "%s\n" "$OUT" | sed -E 's/\x1b\[[0-9;]*m//g' | grep -Eq "Found 21 skills"
