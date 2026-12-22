@@ -5,11 +5,11 @@
 <!-- direct-app-cta -->
 > **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-skills-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Skills Pack](https://img.shields.io/badge/skills-15%20bundled-38BDF8.svg)](#included-skills)
+[![Skills Pack](https://img.shields.io/badge/skills-16%20bundled-38BDF8.svg)](#included-skills)
 [![Zero Local Binaries](https://img.shields.io/badge/security-0%20bundled%20binaries%20%7C%20100%25%20auditable-3FB950.svg)](#included-skills)
 [![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/en/docs?ref=d2-skills-pack-b1)
 
-Install **15 production-ready, 100% auditable Markdown skills (zero bundled `node_modules`, zero auto-run install scripts — incl. RFC 9309 22-Bot AI Crawler Audit, Claude 5.6 MCP Cost Auditor, `LeaderboardCoup` Skill Security Audit, TwitterAPI.io/kaitoeasyapi 410, Google CSE 2027, Grade-A SSR & 3-column GEO, `llms.txt` 404, agentic coding, Telegram, scraper diagnostics & TCO)** into **Codex CLI, Claude Code, Cursor, Cline, Windsurf, or OpenClaw** in one command:
+Install **16 production-ready, 100% auditable Markdown skills (zero bundled `node_modules`, zero auto-run install scripts — incl. 5-Dimension GEO AI Readiness Audit, RFC 9309 22-Bot AI Crawler Audit, Claude 5.6 MCP Cost Auditor, `LeaderboardCoup` Skill Security Audit, TwitterAPI.io/kaitoeasyapi 410, Google CSE 2027, Grade-A SSR & 3-column GEO, `llms.txt` 404, agentic coding, Telegram, scraper diagnostics & TCO)** into **Codex CLI, Claude Code, Cursor, Cline, Windsurf, or OpenClaw** in one command:
 
 ```bash
 npx skills add open-data-benchmarks/skills --all
@@ -21,7 +21,7 @@ Or install a single skill:
 npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 ```
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 138 platforms / 1,142 capabilities.
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 139 platforms / 1,151 capabilities.
 
 ## Included Skills
 
@@ -42,6 +42,7 @@ npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 | `agent-skill-security-audit` | Audit third-party `SKILL.md` / `.zip` / `~/.claude/skills` offline for **`LeaderboardCoup` IoCs** (bundled `node_modules`, `Action-Required`, `runInThisContext` + `inflateRawSync`, `surge.sh`, `dxgibudget.exe`) & prompt smuggling | 100% offline static audit; zero-binary Hosted HTTP MCP optional (`$0/mo`, per-key spend caps) | [Hosted HTTP MCP](https://everyinfra.com/app?ref=d2-skillsec-a) |
 | `claude-5-6-mcp-cost-auditor` | Audit **Claude Opus 5.6 (`$4/$20`)** & **Sonnet 5.6 (`$2/$10`)** 1M-context multi-tool MCP token tax vs pre-structured data APIs (`$0.56–$0.69/1K`) & stateless HTTPS Bearer MCP with spend caps | Cost math & schema-tax formulas 100% offline; stateless HTTPS MCP optional (`$0/mo`, per-key caps) | [Spend-Capped MCP](https://everyinfra.com/app?ref=d2-claude56-a) |
 | `ai-crawler-robots-txt-audit` | RFC 9309 **22-Bot AI Search & Training Crawler** `robots.txt` & `Content-Signal` audit with verified platform matrix (`Tistory`/`zhihu`/`lobste.rs` BLOCK vs `github`/`velog`/`okky`/`habr` ALLOW) | RFC 9309 rules & 30-platform matrix 100% offline; live 6-engine citation sampling optional (`$0.05/run`) | [AI Answers API](https://everyinfra.com/app?ref=d2-robots22-a) |
+| `geo-ai-readiness-audit` | **5-Dimension GEO AI Readiness Audit** (`robots.txt` AI crawlers + `/llms.txt` + JSON-LD entity graph + SSR HTML/Text ratio `>=300` words + canonical/meta-robots hygiene) scored `0–100` (Grades A–F) | All 5 dimensions 100% offline deterministic; live 6-engine citation verification optional (`$0.05/run`) | [AI Answers API](https://everyinfra.com/app?ref=d2-geo-cli-a) |
 
 <!-- free-browser-transcript-tools -->
 ## Try in Browser Without Signup (Free Video Transcript Tools)
