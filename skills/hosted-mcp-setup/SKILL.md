@@ -63,3 +63,9 @@ Get a pay-as-you-go API key (`$0` monthly floor, per-key caps & transparent pay-
 - PydanticAI + MCP Guide: https://everyinfra.com/en/blog/pydanticai-everyinfra-mcp-guide?ref=d2-skills-w8-b1
 
 - **1-Click API Key Dashboard (`/app`, `$0/mo`, per-key caps & transparent pay-as-you-go)**: https://everyinfra.com/app?ref=d2-skills-app-b1&ui_locales=en
+
+## Instant No-Signup Key Provisioning
+
+- **Browser checkout (no signup, from `$10` USD):** [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1)
+- **Autonomous agent spec (no email/login):** [`https://everyinfra.com/auth.md`](https://everyinfra.com/auth.md)
+- **Account console (multi-key management):** [everyinfra.com/app](https://everyinfra.com/app?ref=d2-evid-a&ui_locales=en)

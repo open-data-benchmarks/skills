@@ -12,8 +12,8 @@
       "expected_rule": "stale_catalog_count"
     },
     {
-      "id": "forbidden_prepaid_link",
-      "text": "Buy packs at https://everyinfra.com/en/prepaid?ref=d2-evid-a.",
+      "id": "forbidden_upstream_processor_leak",
+      "text": "Processed via Creem and KyrenPay payment rails.",
       "expected_rule": "forbidden_copy"
     },
     {

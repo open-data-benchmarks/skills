@@ -1,6 +1,6 @@
 # Open Data Benchmarks — All-in-One Agent Skills Pack (`npx skills add`)
 
-> **Source Verification & Automated CI Gate**: Every live catalog count (**156 platforms / 1,595 data capabilities · 94 Search & SEO capabilities · 17 AI search tools**), USD price, and billing rule is audited in [`docs/SOURCE-VERIFICATION.md`](./docs/SOURCE-VERIFICATION.md) and enforced on every commit by [`tests/validate_skills_evidence.py`](./tests/validate_skills_evidence.py) (`--strict` CI gate · [open `/app`](https://everyinfra.com/app?ref=d2-evid-a&ui_locales=en)).
+> **Source Verification & Automated CI Gate**: Every live catalog count (**156 platforms / 1,595 data capabilities · 94 Search & SEO capabilities · 17 AI search tools**), USD price, and billing rule is audited in [`docs/SOURCE-VERIFICATION.md`](./docs/SOURCE-VERIFICATION.md) and enforced on every commit by [`tests/validate_skills_evidence.py`](./tests/validate_skills_evidence.py) (`--strict` CI gate · [no-signup key from `$10` (`/en/prepaid`)](https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1) · agent spec [`auth.md`](https://everyinfra.com/auth.md) · or [sign-in `/app`](https://everyinfra.com/app?ref=d2-evid-a&ui_locales=en)).
 
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [USD Billing](./BILLING.md)
 
