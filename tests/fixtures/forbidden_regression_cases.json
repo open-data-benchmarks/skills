@@ -30,6 +30,11 @@
       "id": "bare_app_link_missing_ui_locales",
       "text": "Open console at https://everyinfra.com/app?ref=d2-evid-a to start.",
       "expected_rule": "bare_app_link"
+    },
+    {
+      "id": "stale_capability_count_1274",
+      "text": "EveryInfra provides 145 platforms / 1,274 data capabilities.",
+      "expected_rule": "stale_catalog_count"
     }
   ]
 }
