@@ -34,9 +34,9 @@ MAX_SKILL_LINES = 500
 
 # Stale EveryInfra catalog numbers that must never reappear as current live counts
 STALE_CATALOG_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
-    ("stale_catalog_count", re.compile(r"\b(121|139|143)[-\s]+platforms?\b", re.I)),
-    ("stale_catalog_count", re.compile(r"\b(871|873|1,?151|1,?201|1,?232|1,?269)\s+(?:structured\s+)?(?:data\s+)?capabilities\b", re.I)),
-    ("stale_catalog_count", re.compile(r"145\s+platforms\s*(?:/|and|·)\s*1,?2(?:01|32|69)\b", re.I)),
+    ("stale_catalog_count", re.compile(r"\b(121|139|143|145)[-\s]+platforms?\b", re.I)),
+    ("stale_catalog_count", re.compile(r"\b(871|873|1,?151|1,?201|1,?232|1,?269|1,?274|1,?583)\s+(?:structured\s+)?(?:data\s+)?capabilities\b", re.I)),
+    ("stale_catalog_count", re.compile(r"156\s+platforms\s*(?:/|and|·)\s*1,?(?:274|583)\b", re.I)),
 ]
 
 FORBIDDEN_COPY_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
