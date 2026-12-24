@@ -12,7 +12,7 @@ Use this skill ONLY when an agent or developer needs to find and replace depreca
 - **Open REST + Remote MCP Replacement (`POST https://api.everyinfra.com/api/v1/search`)**:
   - `web` tool (`q`, `site`, `location`, `after`, `before`, `page`, `num`): **`$0.69 / 1K`** (`$0.000694/call`) — **86.2% cheaper** than legacy `$5.00/1K`, `$0/mo` subscription, non-expiring balance, per-key spend caps, no 100/day cap.
   - Companion search endpoints: `bing.search` (`$0.56/1K`), `duckduckgo.search` (`$0.56/1K`), `google_news.search` (`$0.79/1K`), `google_shopping.search` (`$0.79/1K`), `google_ai_overview.answer` (`$1.25/1K`).
-  - Same API key works with remote MCP (`https://api.everyinfra.com/mcp`, tool `everyinfra_search`) and 157 platforms / 1,606 data capabilities — [Get API Key](https://everyinfra.com/app?ref=d2-cse-sunset-b1&ui_locales=en).
+  - Same API key works with remote MCP (`https://api.everyinfra.com/mcp`, tool `everyinfra_search`) and 159 platforms / 1,640 data capabilities — [Get API Key](https://everyinfra.com/app?ref=d2-cse-sunset-b1&ui_locales=en).
 
 ## Parameter Mapping (`customsearch/v1` → `POST /api/v1/search`)
 

@@ -35,7 +35,7 @@ Assume **10,000 structured extractions** where each raw HTML page + schema promp
 | Raw HTML -> LLM (Sonnet 5.6 `$2/$10` per 1M) | `10,870` billed calls | `~$21.74 / 1K` | `~$217.40` | High (retries billed every failure) |
 | **Deterministic Structured Data API (`EveryInfra`)** | **`10,000` calls (`0` LLM parse retries)** | **From `$0.56 / 1K`** | **From `$5.60`** | **Zero (typed JSON schema, `422` & empty sync results `$0`)** |
 
-> **Keep LLMs for reasoning, not HTML-to-JSON parsing.** Pull deterministic typed JSON across **157 platforms · 1,606 data capabilities · 11 categories + 17 standalone AI search tools** first, then pass compact, schema-clean fields to your LLM only where synthesis is needed.
+> **Keep LLMs for reasoning, not HTML-to-JSON parsing.** Pull deterministic typed JSON across **159 platforms · 1,640 data capabilities · 11 categories + 17 standalone AI search tools** first, then pass compact, schema-clean fields to your LLM only where synthesis is needed.
 
 ## 3. 30-Second Deterministic JSON Switch (No Signup Required)
 
