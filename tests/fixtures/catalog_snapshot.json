@@ -1,18 +1,18 @@
 {
-  "verified_at_sgt": "2026-12-24 09:15 SGT",
-  "verified_at_utc": "2026-12-24 01:15 UTC",
+  "verified_at_sgt": "2026-12-24 21:20 SGT",
+  "verified_at_utc": "2026-12-24 13:20 UTC",
   "expected_skill_count": 22,
   "live_catalog": {
-    "platforms": 157,
-    "data_capabilities": 1606,
+    "platforms": 159,
+    "data_capabilities": 1640,
     "search_seo_vertical_capabilities": 94,
     "standalone_ai_search_tools": 17,
-    "eventbrite_actions": 6,
+    "eventbrite_actions": 9,
     "min_price_per_1k_usd": 0.56,
     "min_topup_usd": 10,
     "monthly_subscription_usd": 0,
     "categories": 11,
-    "business_capabilities": 92,
+    "business_capabilities": 97,
     "jobs_capabilities": 51
   },
   "canonical_sources": [
