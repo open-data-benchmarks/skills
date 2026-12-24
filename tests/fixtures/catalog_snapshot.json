@@ -1,10 +1,10 @@
 {
-  "verified_at_sgt": "2026-12-24 02:01 SGT",
-  "verified_at_utc": "2026-12-23 18:01 UTC",
+  "verified_at_sgt": "2026-12-24 09:15 SGT",
+  "verified_at_utc": "2026-12-24 01:15 UTC",
   "expected_skill_count": 22,
   "live_catalog": {
-    "platforms": 156,
-    "data_capabilities": 1595,
+    "platforms": 157,
+    "data_capabilities": 1606,
     "search_seo_vertical_capabilities": 94,
     "standalone_ai_search_tools": 17,
     "eventbrite_actions": 6,
