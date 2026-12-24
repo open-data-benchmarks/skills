@@ -1,6 +1,6 @@
 # Source Verification & Live Evidence Ledger
 
-> **Verification Timestamp:** `2026-12-23 23:29 SGT` (`2026-12-23 15:29 UTC`)  
+> **Verification Timestamp:** `2026-12-24 09:15 SGT` (`2026-12-24 01:15 UTC`)  
 > **Scope:** All `22` Agent Skills in `skills/*/SKILL.md` and `README.md` in `open-data-benchmarks/skills`.  
 > **Automated Enforcement:** Verified on every push, pull request, and weekly scheduled run by [`tests/validate_skills_evidence.py`](../tests/validate_skills_evidence.py) in [`.github/workflows/ci.yml`](../.github/workflows/ci.yml).
 
@@ -15,9 +15,9 @@
 
 ## 1. Live Catalog & Pricing Evidence Table
 
-| # | Claim Used Across Skills | Status | Canonical Live Source | Firsthand Verified Value (`2026-12-23 23:29 SGT`) |
+| # | Claim Used Across Skills | Status | Canonical Live Source | Firsthand Verified Value (`2026-12-24 09:15 SGT`) |
 |---|---|---|---|---|
-| 1 | Total platforms & structured data capabilities | **VERIFIED** | [`api.everyinfra.com/api/v1/social/catalog?compact=1`](https://api.everyinfra.com/api/v1/social/catalog?compact=1) | **`156` platforms · `1,595` data capabilities** across `11` categories (incl. `eventbrite` expanded to `6` actions: `search` `$0.001389`, `event_detail` `$0.000556`, `organizer_detail` `$0.001917`, `organizer_events` `$0.001639`, `trending_searches` `$0.003`, `top_organizers` `$0.015361`) |
+| 1 | Total platforms & structured data capabilities | **VERIFIED** | [`api.everyinfra.com/api/v1/social/catalog?compact=1`](https://api.everyinfra.com/api/v1/social/catalog?compact=1) | **`157` platforms · `1,606` data capabilities** across `11` categories (incl. `eventbrite` expanded to `6` actions: `search` `$0.001389`, `event_detail` `$0.000556`, `organizer_detail` `$0.001917`, `organizer_events` `$0.001639`, `trending_searches` `$0.003`, `top_organizers` `$0.015361`) |
 | 2 | Standalone AI Search tools count | **VERIFIED** | [`api.everyinfra.com/api/v1/search/tools`](https://api.everyinfra.com/api/v1/search/tools) | **`17` standalone AI search tools** (`/api/v1/search`, priced from `$0.000694/call` ≈ `$0.69/1K`) |
 | 3 | Search & SEO vertical capabilities (`/market/search-seo`) | **VERIFIED** | [`everyinfra.com/market/search-seo`](https://everyinfra.com/market/search-seo?ref=d2-evid-a) | **`94` Search & SEO capabilities** (including `17` newly added Keyword, Domain, and Backlink endpoints — distinct from the `17` standalone AI search tools) |
 | 4 | Keywords API (`5` actions) USD pricing | **VERIFIED** | [`api.everyinfra.com/api/v1/social/catalog?platform=keywords`](https://api.everyinfra.com/api/v1/social/catalog?platform=keywords) | `ideas` `$0.041`, `search_volume` `$0.153`, `overview` `$0.163`, `difficulty` `$0.224`, `intent` `$0.224` (`HTTP 200` on [`/en/keywords-api`](https://everyinfra.com/en/keywords-api?ref=d2-evid-a)) |
