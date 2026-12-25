@@ -1,23 +1,19 @@
 ---
 name: xiaohongshu-rednote-research
-description: Use when searching Xiaohongshu (RedNote) notes, exporting nested comments/sub_comments, screening Pugongying (pgy_content_square) creators, or running brand sentiment audits using live USD pay-as-you-go APIs or zero-signup sandbox.
+description: Use when searching Xiaohongshu (RedNote) notes, exporting nested comments/sub_comments, screening Pugongying (pgy_content_square) creators, or running brand sentiment audits using live USD pay-as-you-go APIs (23 live capabilities, 98.8% comments success rate, Failed sync calls aren't charged).
 ---
 
 # Xiaohongshu (RedNote) Research & Sentiment Skill
 
-## Live Capabilities & Pricing (USD Pay-As-You-Go, $0/mo Floor, Failed = $0)
-- **20 Standard Sync Endpoints (`$5.56 / 1K`, `$0.00556/call` — eligible for zero-signup sandbox `<= $0.006/call`)**:
+## Live Capabilities & Pricing (USD Pay-As-You-Go, $0/mo Floor · Failed sync calls aren't charged)
+- **`23` Live Xiaohongshu Capabilities (`$5.56 / 1K` standard sync; **`98.8%`** customer-facing comments success rate)**:
   `search`, `search_suggest`, `search_users`, `note`, `note_location`, `comments`, `sub_comments`, `comments_batch`, `profile`, `user_posts`, `followers_list`, `following_list`, `hashtag`, `hashtag_detail`, `feed_categories`, `trending`, `video`, `product_search`, `product_detail`, `reviews`.
-- **Pugongying Creator Marketplace (`pgy_content_square`)**: **`$16.00 / 1K`** (`$0.016/call` — exceeds `$0.006/call` sandbox per-call cap; requires funded pay-as-you-go `EVERYINFRA_API_KEY`).
+- **Pugongying Creator Marketplace (`pgy_content_square`)**: **`$16.00 / 1K`** (`$0.016/call` — funded pay-as-you-go `EVERYINFRA_API_KEY`, `$0/mo` subscription).
 
-## Zero-Signup Live Sandbox Test (No Credit Card)
+## Live API Quick Test (Pay-As-You-Go USD · No-Signup Key from `$10` at `/en/prepaid`)
 ```bash
-SBX_TOKEN=$(curl -sS -X POST https://api.everyinfra.com/api/v1/sandbox/token \
-  -H "Content-Type: application/json" \
-  -d '{"ref":"d2-xhs-skills-b1","client_name":"odb-skills"}' | node -e "console.log(JSON.parse(require('fs').readFileSync(0,'utf8')).token || '')")
-
 curl -sS -X POST https://api.everyinfra.com/api/v1/social \
-  -H "Authorization: Bearer $SBX_TOKEN" \
+  -H "Authorization: Bearer $EVERYINFRA_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"platform":"xiaohongshu","action":"search","params":{"keyword":"露营装备","page":1}}'
 ```

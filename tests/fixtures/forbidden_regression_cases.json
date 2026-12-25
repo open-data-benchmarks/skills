@@ -12,6 +12,11 @@
       "expected_rule": "stale_catalog_count"
     },
     {
+      "id": "stale_catalog_count_171_1753",
+      "text": "EveryInfra covers 171 platforms and 1,753 data capabilities.",
+      "expected_rule": "stale_catalog_count"
+    },
+    {
       "id": "forbidden_upstream_processor_leak",
       "text": "Processed via Creem and KyrenPay payment rails.",
       "expected_rule": "forbidden_copy"
@@ -19,6 +24,16 @@
     {
       "id": "forbidden_failed_calls_zero",
       "text": "Pay-as-you-go USD with failed calls $0 across all async jobs.",
+      "expected_rule": "forbidden_copy"
+    },
+    {
+      "id": "forbidden_empty_results_free",
+      "text": "Validation errors and empty sync results $0 on every call.",
+      "expected_rule": "forbidden_copy"
+    },
+    {
+      "id": "forbidden_legacy_search_seo_label",
+      "text": "Query 94 Search & SEO capabilities across one key.",
       "expected_rule": "forbidden_copy"
     },
     {

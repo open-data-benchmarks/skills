@@ -34,15 +34,19 @@ MAX_SKILL_LINES = 500
 
 # Stale EveryInfra catalog numbers that must never reappear as current live counts
 STALE_CATALOG_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
-    ("stale_catalog_count", re.compile(r"\b(121|139|143|145|157|159|160)[-\s]+platforms?\b", re.I)),
-    ("stale_catalog_count", re.compile(r"\b(871|873|1,?151|1,?201|1,?232|1,?269|1,?274|1,?583|1,?606|1,?640|1,?713)\s+(?:structured\s+)?(?:data\s+)?capabilities\b", re.I)),
-    ("stale_catalog_count", re.compile(r"156\s+platforms\s*(?:/|and|·)\s*1,?(?:274|583)\b", re.I)),
+    ("stale_catalog_count", re.compile(r"\b(110|121|126|127|138|139|143|145|157|159|160|171)[-\s]+platforms?\b", re.I)),
+    ("stale_catalog_count", re.compile(r"\b(871|873|944|954|1,?080|1,?142|1,?151|1,?201|1,?232|1,?269|1,?274|1,?581|1,?583|1,?595|1,?606|1,?639|1,?640|1,?713|1,?753|1,?784)\s+(?:structured\s+)?(?:data\s+)?capabilities\b", re.I)),
+    ("stale_catalog_count", re.compile(r"156\s+platforms\s*(?:/|and|·)\s*1,?(?:274|583|595)\b", re.I)),
 ]
 
 FORBIDDEN_COPY_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("forbidden_copy", re.compile(r"\b(creem|kyrenpay|omggrow)\b", re.I)),
     ("forbidden_copy", re.compile(r"\bfailed\s+(?:calls|rows|sync\s+calls)\s+`?\$0`?", re.I)),
     ("forbidden_copy", re.compile(r"\buncharged\s+failures\b", re.I)),
+    ("forbidden_copy", re.compile(r"\bempty\s+(?:sync\s+)?results\b", re.I)),
+    ("forbidden_copy", re.compile(r"\bSearch\s*&\s*SEO\b", re.I)),
+    ("forbidden_copy", re.compile(r"\b5\s+US\s+cents\b", re.I)),
+    ("forbidden_copy", re.compile(r"\bpinduoduo\.product_detail\b", re.I)),
 ]
 
 BINARY_EXTENSIONS = {".exe", ".dll", ".so", ".dylib", ".bin", ".wasm", ".msi", ".pkg"}
@@ -113,7 +117,7 @@ def run_validation(strict: bool = False) -> int:
     expected_count = int(snapshot["expected_skill_count"])
     live_plat = int(snapshot["live_catalog"]["platforms"])
     live_caps = int(snapshot["live_catalog"]["data_capabilities"])
-    live_seo = int(snapshot["live_catalog"]["search_seo_vertical_capabilities"])
+    live_seo = int(snapshot["live_catalog"]["seo_geo_capabilities"])
     live_tools = int(snapshot["live_catalog"]["standalone_ai_search_tools"])
 
     # 2. Validate every skill directory under skills/

@@ -9,9 +9,9 @@ Use this skill when building programmatic **Generative Engine Optimization (GEO)
 
 ## 1. Exact Catalog Boundaries (Do Not Confuse Tool Counts)
 
-EveryInfra exposes two distinct search/GEO layers behind one API key (`171 platforms / 1,753 data capabilities` total):
+EveryInfra exposes two distinct search/GEO layers behind one API key (`176 platforms / 1,785 data capabilities` = `Data APIs 156/1,716 + SEO / GEO 69` total):
 
-1. **Search & SEO Vertical (`/market/search-seo`) — `94` data capabilities**: Includes **`ai_answers`** (live web answers & citation URLs across ChatGPT, Perplexity, Gemini, Claude, Copilot), **`seo_domains`** (including `ai_overview_reference` for Google AI Overview citations), **`keywords`** (Google Ads volume/CPC/KD/intent), **`backlinks`**, and SERP endpoints.
+1. **SEO / GEO Vertical (`/market/search-seo`) — `69` data capabilities**: Includes **`ai_answers`** (live web answers & citation URLs across ChatGPT, Perplexity, Gemini, Claude, Copilot), **`seo_domains`** (including `ai_overview_reference` for Google AI Overview citations), **`keywords`** (Google Ads volume/CPC/KD/intent), **`backlinks`**, and SERP endpoints.
 2. **Standalone AI Search Tools (`/api/v1/search`) — `17` tools**: Fast web/news/academic/site-read tools priced from `$0.000694/call` (`$0.69/1K`).
 
 ## 2. Three-Column GEO Scoring Framework (Offline Deterministic)
@@ -27,7 +27,7 @@ For every tracked buyer prompt `p` and engine `e` in `{chatgpt, perplexity, gemi
 ### Budget Math (USD Pay-As-You-Go, `$0/mo` Floor)
 
 - **20 daily buyer prompts × 6 engines** = `120` queries/day (`3,600`/month) -> **a fraction of `$199–$499/mo` fixed GEO SaaS tiers**, billed strictly per call in USD with non-expiring top-ups from `$10`.
-- **Billing accuracy**: Validation errors (`422`) and empty results on synchronous calls charge `$0`; async jobs are billed once created.
+- **Billing accuracy**: **Failed sync calls aren't charged**; async jobs are billed once created.
 
 ### Minimal Python 6-Engine Citation Probe
 
