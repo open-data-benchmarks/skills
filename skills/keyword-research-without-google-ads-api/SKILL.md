@@ -17,15 +17,15 @@ Use this skill when building AI keyword research pipelines, programmatic SEO top
 | Track | Best For | Requirements | Limitations |
 | --- | --- | --- | --- |
 | **Track A: Google Ads `KeywordPlanIdeaService` (Optional)** | Teams that already hold an approved **Basic Access** developer token + active ad spend | Approved developer token, active Google Ads spend, client libraries | `1 QPS` cap; no SERP, no KD, no intent, no backlinks, no AI Overview citations |
-| **Track B: Zero-Approval Structured SEO API (`/market/search-seo`)** | Instant agentic workflows, zero ad-account review, full SERP + KD + intent + domain gap + backlinks + AI Overview | Single Bearer API key (`$0/mo` subscription, USD pay-as-you-go, top-ups from `$10`) | Per-call USD pricing (`$0.021–$0.224/call`; `422` validation errors & empty sync results `$0`; async jobs billed once created) |
+| **Track B: Zero-Approval Structured SEO API (`/market/search-seo`)** | Instant agentic workflows, zero ad-account review, full SERP + KD + intent + domain gap + backlinks + AI Overview | Single Bearer API key (`$0/mo` subscription, USD pay-as-you-go, top-ups from `$10`) | Per-call USD pricing (`$0.021–$0.224/call`; Failed sync calls aren't charged; async jobs billed once created) |
 
 > **Hybrid pattern (highest ROI)**: If you already have Track A approved, pull raw 10K seed keyword volumes from `KeywordPlanIdeaService`, deduplicate locally, then enrich the top 50–200 candidate terms via Track B for `difficulty`, `intent`, `seo_domains` (`ai_overview_reference`), and `backlinks`. If you do **not** have Track A approved, run Track B end-to-end in 30 seconds with zero approval queue.
 
 ## 2. Exact Live Catalog Scope (Verified USD Pay-As-You-Go)
 
-EveryInfra provides **171 platforms / 1,753 data capabilities** behind one Bearer API key, including:
+EveryInfra provides **176 platforms / 1,785 data capabilities (`Data APIs 156/1,716 + SEO / GEO 69`)** behind one Bearer API key, including:
 
-- **`/market/search-seo` — `94` Search & SEO capabilities** (SERP, keyword volume/ideas/KD/intent, competitor domains, `ai_overview_reference`, 2019+ backlink index, and 6-engine `ai_answers`);
+- **`/market/search-seo` — `69` SEO / GEO capabilities** (SERP, keyword volume/ideas/KD/intent, competitor domains, `ai_overview_reference`, 2019+ backlink index, and 6-engine `ai_answers`);
 - **`/api/v1/search` — `17` standalone AI search tools** (fast web, news, academic, and page-read tools from `$0.69/1K`).
 
 ### Core Zero-Approval SEO Actions (`POST https://api.everyinfra.com/api/v1/social`)

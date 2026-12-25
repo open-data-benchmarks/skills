@@ -38,7 +38,7 @@ Evaluate all 5 dimensions offline from static HTML + `robots.txt` + `/llms.txt` 
 
 Once a site passes the 5-dimension offline readiness audit (`Grade A/B`), verify real citations across ChatGPT, Perplexity, Claude, Gemini, Google AI Overview, and DeepSeek—or batch-crawl JS-rendered/anti-bot competitor pages—without any monthly SaaS subscription:
 
-- **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from `$0.56/1K`, `$0/mo` subscription, per-key USD spend caps)** across **171 platforms / 1,753 data capabilities / 17 search tools** via unified REST & stateless HTTPS Remote MCP (`https://api.everyinfra.com/mcp`, `Authorization: Bearer <KEY>`).
-- **Live 6-engine AI Answers sampling**: `POST https://api.everyinfra.com/api/v1/social/ai_answers/answer` (`$0.05` per 6-engine query vs `$0.195` on subscription GEO trackers).
+- **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from `$0.56/1K`, `$0/mo` subscription, per-key USD spend caps)** across **176 platforms / 1,785 data capabilities (`Data APIs 156/1,716 + SEO / GEO 69`) + 17 AI search tools** via unified REST & stateless HTTPS Remote MCP (`https://api.everyinfra.com/mcp`, `Authorization: Bearer <KEY>`).
+- **Live 6-engine AI Answers sampling**: `POST https://api.everyinfra.com/api/v1/social/ai_answers/answer` (`$0.00125/answer` vs `$0.195` on subscription GEO trackers).
 - **Managed web `read` / `crawl`**: `POST https://api.everyinfra.com/api/v1/search` (`$0.69/1K`).
 - **Get a pay-as-you-go key (`$0/mo` floor)**: `https://everyinfra.com/app?ref=d2-geo-cli-a&ui_locales=en`

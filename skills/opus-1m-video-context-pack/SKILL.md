@@ -9,7 +9,7 @@ With **Claude Opus 5.6 (`$4/M` input, `$20/M` output, `1M` context)** and **Sonn
 
 ## 1. Verified Per-Platform Data Extraction Unit Costs (USD Pay-as-You-Go)
 
-Fetch structured JSON transcripts, comments, and danmaku without personal cookies or proxy pools via **EveryInfra (`139` platforms / `1,274` capabilities / `17` search tools, `$0/mo` subscription, per-key USD spend caps)** over REST (`POST https://api.everyinfra.com/api/v1/social`) or stateless HTTPS Remote MCP (`https://api.everyinfra.com/mcp`, `Authorization: Bearer <KEY>`):
+Fetch structured JSON transcripts, comments, and danmaku without personal cookies or proxy pools via **EveryInfra (`176` platforms / `1,785` capabilities / `17` search tools, `$0/mo` subscription, per-key USD spend caps)** over REST (`POST https://api.everyinfra.com/api/v1/social`) or stateless HTTPS Remote MCP (`https://api.everyinfra.com/mcp`, `Authorization: Bearer <KEY>`):
 
 | Platform | Capability (`action`) | Verified Cost (USD) | Notes |
 |---|---|---:|---|

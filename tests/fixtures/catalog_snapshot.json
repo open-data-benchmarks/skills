@@ -1,27 +1,39 @@
 {
-  "verified_at_sgt": "2026-12-25 02:58 SGT",
-  "verified_at_utc": "2026-12-24 18:58 UTC",
+  "verified_at_sgt": "2026-12-26 01:15 SGT",
+  "verified_at_utc": "2026-12-25 17:15 UTC",
   "expected_skill_count": 22,
   "live_catalog": {
-    "platforms": 171,
-    "data_capabilities": 1753,
-    "search_seo_vertical_capabilities": 94,
+    "platforms": 176,
+    "data_capabilities": 1785,
+    "data_apis_platforms": 156,
+    "data_apis_capabilities": 1716,
+    "seo_geo_capabilities": 69,
     "standalone_ai_search_tools": 17,
-    "eventbrite_actions": 17,
+    "xiaohongshu_capabilities": 23,
+    "xiaohongshu_comments_success_rate": "98.8%",
+    "pinduoduo_capabilities": 17,
     "min_price_per_1k_usd": 0.56,
     "min_topup_usd": 10,
     "monthly_subscription_usd": 0,
     "categories": 11,
-    "business_capabilities": 100,
+    "social_capabilities": 654,
+    "ecommerce_capabilities": 293,
+    "video_capabilities": 254,
+    "knowledge_capabilities": 168,
+    "business_capabilities": 114,
+    "finance_capabilities": 92,
+    "ai_seo_capabilities": 69,
     "jobs_capabilities": 51,
     "maps_capabilities": 37,
-    "baidu_maps_actions": 2
+    "lead_gen_capabilities": 32,
+    "travel_capabilities": 21
   },
   "canonical_sources": [
     "https://api.everyinfra.com/api/v1/social/catalog?compact=1",
     "https://api.everyinfra.com/api/v1/search/tools",
     "https://everyinfra.com/llms.txt",
     "https://everyinfra.com/market/search-seo",
+    "https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1",
     "https://everyinfra.com/app?ref=d2-evid-a&ui_locales=en"
   ]
 }
