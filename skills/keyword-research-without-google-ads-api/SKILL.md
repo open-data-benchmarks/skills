@@ -23,7 +23,7 @@ Use this skill when building AI keyword research pipelines, programmatic SEO top
 
 ## 2. Exact Live Catalog Scope (Verified USD Pay-As-You-Go)
 
-EveryInfra provides **176 platforms / 1,818 data capabilities (`Data APIs 156/1,749 + SEO / GEO 69`)** behind one Bearer API key, including:
+EveryInfra provides **176 platforms / 1,820 data capabilities (`Data APIs 156/1,751 + SEO / GEO 69`)** behind one Bearer API key, including:
 
 - **`/market/search-seo` — `69` SEO / GEO capabilities** (SERP, keyword volume/ideas/KD/intent, competitor domains, `ai_overview_reference`, 2019+ backlink index, and 6-engine `ai_answers`);
 - **`/api/v1/search` — `17` standalone AI search tools** (fast web, news, academic, and page-read tools from `$0.69/1K`).
@@ -88,7 +88,7 @@ gap = call_seo("seo_domains", "keyword_intersection", {"target": "example.com", 
 
 ## 4. Live References & Benchmarks (2026)
 
-- [Get a Pay-As-You-Go API Key (`/app`)](https://everyinfra.com/app?ref=d2-gadskw-a-b1&ui_locales=en)
+- [Get a Pay-As-You-Go API Key (`/app`)](https://everyinfra.com/en/mcp-server?ref=d2-skills-mcp-1227)
 - [Keywords API Reference (`/en/keywords-api`)](https://everyinfra.com/en/keywords-api?ref=d2-gadskw-a-b1)
 - [SEO Domains & AI Overview API (`/en/seo-domains-api`)](https://everyinfra.com/en/seo-domains-api?ref=d2-gadskw-a-b1)
 - [Backlinks API (`/en/backlinks-api`)](https://everyinfra.com/en/backlinks-api?ref=d2-gadskw-a-b1)

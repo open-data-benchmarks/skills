@@ -9,7 +9,7 @@ Use this skill when building programmatic **Generative Engine Optimization (GEO)
 
 ## 1. Exact Catalog Boundaries (Do Not Confuse Tool Counts)
 
-EveryInfra exposes two distinct search/GEO layers behind one API key (`176 platforms / 1,818 data capabilities` = `Data APIs 156/1,749 + SEO / GEO 69` total):
+EveryInfra exposes two distinct search/GEO layers behind one API key (`176 platforms / 1,820 data capabilities` = `Data APIs 156/1,751 + SEO / GEO 69` total):
 
 1. **SEO / GEO Vertical (`/market/search-seo`) — `69` data capabilities**: Includes **`ai_answers`** (live web answers & citation URLs across ChatGPT, Perplexity, Gemini, Claude, Copilot), **`seo_domains`** (including `ai_overview_reference` for Google AI Overview citations), **`keywords`** (Google Ads volume/CPC/KD/intent), **`backlinks`**, and SERP endpoints.
 2. **Standalone AI Search Tools (`/api/v1/search`) — `17` tools**: Fast web/news/academic/site-read tools priced from `$0.000694/call` (`$0.69/1K`).
@@ -58,4 +58,4 @@ curl -sS "https://api.everyinfra.com/api/v1/social/catalog?platform=ai_answers"
 - [GEO AI Visibility Monitoring: 20 Prompts Daily Cost & Architecture](https://everyinfra.com/en/blog/geo-ai-visibility-monitoring-20-prompts-daily?ref=d2-geo6-a-b1)
 - [Python AI Visibility Dashboard Across 6 Engines](https://everyinfra.com/en/blog/python-ai-visibility-dashboard-6-engines?ref=d2-geo6-a-b1)
 - [SEO Agency AI Visibility Monthly Report Blueprint](https://everyinfra.com/en/blog/seo-agency-ai-visibility-monthly-report?ref=d2-geo6-a-b1)
-- [Open EveryInfra Console (`/app`)](https://everyinfra.com/app?ref=d2-geo6-a-b1&ui_locales=en)
+- [Open EveryInfra Console (`/app`)](https://everyinfra.com/en/mcp-server?ref=d2-skills-mcp-1227)

@@ -35,7 +35,7 @@ Assume **10,000 structured extractions** where each raw HTML page + schema promp
 | Raw HTML -> LLM (Sonnet 5.6 `$2/$10` per 1M) | `10,870` billed calls | `~$21.74 / 1K` | `~$217.40` | High (retries billed every failure) |
 | **Deterministic Structured Data API (`EveryInfra`)** | **`10,000` calls (`0` LLM parse retries)** | **From `$0.56 / 1K`** | **From `$5.60`** | **Zero (typed JSON schema; Failed synchronous calls are not charged)** |
 
-> **Keep LLMs for reasoning, not HTML-to-JSON parsing.** Pull deterministic typed JSON across **176 platforms · 1,818 data capabilities (`Data APIs 156/1,749 + SEO / GEO 69`) · 11 categories + 17 standalone AI search tools** first, then pass compact, schema-clean fields to your LLM only where synthesis is needed.
+> **Keep LLMs for reasoning, not HTML-to-JSON parsing.** Pull deterministic typed JSON across **176 platforms · 1,820 data capabilities (`Data APIs 156/1,751 + SEO / GEO 69`) · 11 categories + 17 standalone AI search tools** first, then pass compact, schema-clean fields to your LLM only where synthesis is needed.
 
 ## 3. 30-Second Deterministic JSON Switch (No Signup Required)
 
@@ -49,5 +49,5 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
 
 - **No-signup instant key (from `$10` USD, shown right after payment):** [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d2-pf-jsondrift-b1)
 - **Autonomous agent payment spec (no email/browser login):** [`https://everyinfra.com/auth.md`](https://everyinfra.com/auth.md)
-- **Account console (multi-key spend caps):** [everyinfra.com/app](https://everyinfra.com/app?ref=d2-jsondrift-a-b1&ui_locales=en)
+- **Account console (multi-key spend caps):** [everyinfra.com/en/mcp-server](https://everyinfra.com/en/mcp-server?ref=d2-skills-mcp-1227)
 - **Discover exact live schemas without a key:** `curl -sS "https://api.everyinfra.com/api/v1/social/catalog?compact=1"`

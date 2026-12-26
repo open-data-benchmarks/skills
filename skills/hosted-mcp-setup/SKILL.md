@@ -7,7 +7,7 @@ description: Configure Hosted HTTP MCP (https://api.everyinfra.com/mcp) and zero
 
 Use this skill to wire EveryInfra Hosted HTTP MCP or Open Data Benchmarks zero-key local MCP tools into any MCP-compatible AI agent.
 
-## 1. Hosted HTTP MCP (Zero Local Dependencies · 176 Platforms / 1,818 data capabilities)
+## 1. Hosted HTTP MCP (Zero Local Dependencies · 176 Platforms / 1,820 data capabilities)
 
 ### Claude Code
 ```bash
@@ -42,12 +42,12 @@ claude mcp add scraper-antibot-diagnose -- npx -y scraper-antibot-diagnose-mcp m
 claude mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 ```
 
-Get a pay-as-you-go API key (`$0` monthly floor, per-key caps & transparent pay-as-you-go): `https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en`.
+Get a pay-as-you-go API key (`$0` monthly floor, per-key caps & transparent pay-as-you-go): `https://everyinfra.com/en/mcp-server?ref=d2-skills-mcp-1227`.
 
 ## Instant No-Signup API Key (`/en/prepaid`)
 - Buy a non-expiring pay-as-you-go Bearer API key from `$10` USD with zero account registration at [`everyinfra.com/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1) (agent payment spec: [`auth.md`](https://everyinfra.com/auth.md); Failed synchronous calls are not charged).
 - Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
-- Get API Key (10s): https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en
+- Get API Key (10s): https://everyinfra.com/en/mcp-server?ref=d2-skills-mcp-1227
 
 <!-- g1-44-transcript-guides -->
 ## Related Transcript & MCP Architecture Guides
@@ -62,10 +62,10 @@ Get a pay-as-you-go API key (`$0` monthly floor, per-key caps & transparent pay-
 - GPT Live 1.2 Voice/Video Agent Social Data: https://everyinfra.com/en/blog/gpt-live-1-2-voice-video-agent-social-data?ref=d2-skills-w8-b1
 - PydanticAI + MCP Guide: https://everyinfra.com/en/blog/pydanticai-everyinfra-mcp-guide?ref=d2-skills-w8-b1
 
-- **1-Click API Key Dashboard (`/app`, `$0/mo`, per-key caps & transparent pay-as-you-go)**: https://everyinfra.com/app?ref=d2-skills-app-b1&ui_locales=en
+- **1-Click API Key Dashboard (`/app`, `$0/mo`, per-key caps & transparent pay-as-you-go)**: https://everyinfra.com/en/mcp-server?ref=d2-skills-mcp-1227
 
 ## Instant No-Signup Key Provisioning
 
 - **Browser checkout (no signup, from `$10` USD):** [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1)
 - **Autonomous agent spec (no email/login):** [`https://everyinfra.com/auth.md`](https://everyinfra.com/auth.md)
-- **Account console (multi-key management):** [everyinfra.com/app](https://everyinfra.com/app?ref=d2-evid-a&ui_locales=en)
+- **Account console (multi-key management):** [everyinfra.com/en/mcp-server](https://everyinfra.com/en/mcp-server?ref=d2-skills-mcp-1227)

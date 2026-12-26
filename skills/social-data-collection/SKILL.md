@@ -1,6 +1,6 @@
 ---
 name: social-data-collection
-description: Collect structured public data across 176 platforms and 1,818 data capabilities plus 17 web search tools (TikTok, Instagram, Xiaohongshu/RedNote, Douyin, X/Twitter, YouTube, LinkedIn, Amazon, Google Maps, Web Search, AI Answers) via one unified pay-as-you-go REST API or Hosted HTTP MCP ($0/mo subscription, per-key spend caps, non-expiring balance).
+description: Collect structured public data across 176 platforms and 1,820 data capabilities plus 17 web search tools (TikTok, Instagram, Xiaohongshu/RedNote, Douyin, X/Twitter, YouTube, LinkedIn, Amazon, Google Maps, Web Search, AI Answers) via one unified pay-as-you-go REST API or Hosted HTTP MCP ($0/mo subscription, per-key spend caps, non-expiring balance).
 ---
 
 # Unified 176-Platform Data Collection (`social-data-collection`)
@@ -8,7 +8,7 @@ description: Collect structured public data across 176 platforms and 1,818 data 
 Use this skill when the user needs structured public social, e-commerce, search, maps, or AI search data without maintaining brittle headless browsers, residential proxies, or per-platform vendor subscriptions.
 
 ## Core Advantages
-- **176 platforms / 1,818 data capabilities (`Data APIs 156/1,749 + SEO / GEO 69`)** behind one API key (`EVERYINFRA_API_KEY`) and one unified schema.
+- **176 platforms / 1,820 data capabilities (`Data APIs 156/1,751 + SEO / GEO 69`)** behind one API key (`EVERYINFRA_API_KEY`) and one unified schema.
 - **Transparent USD pay-as-you-go**: `$0` monthly commitment, non-expiring prepaid balance, per-key spend caps (**Failed synchronous calls are not charged**; async jobs bill when created).
 - **Zero local browser overhead**: Works over REST (`https://api.everyinfra.com`) or Hosted HTTP MCP (`https://api.everyinfra.com/mcp`).
 
@@ -21,7 +21,7 @@ Use this skill when the user needs structured public social, e-commerce, search,
 
 ## Setup & Keys
 - Always read `EVERYINFRA_API_KEY` from environment variables; never hardcode keys in source files.
-- Docs & pay-as-you-go signup: `https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en`.
+- Docs & pay-as-you-go signup: `https://everyinfra.com/en/mcp-server?ref=d2-skills-mcp-1227`.
 
 <!-- g1-44-transcript-guides -->
 ## Related Video Transcript Guides

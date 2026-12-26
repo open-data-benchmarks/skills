@@ -1,4 +1,4 @@
-# Transparent Pay-As-You-Go USD Billing — 176 platforms / 1,818 capabilities
+# Transparent Pay-As-You-Go USD Billing — 176 platforms / 1,820 capabilities
 
 > **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from `$0.56/1K`, `$0/mo` subscription, per-key spend caps, non-expiring balance; Failed synchronous calls are not charged).**
 
@@ -14,7 +14,7 @@
 
 ## Instant Pay-As-You-Go Access (No Monthly Subscription)
 - **No-signup instant key (from `$10` USD, balance never expires)**: https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1 (agent spec: https://everyinfra.com/auth.md)
-- **1-Click Console & Per-Key Spend Caps (`/app`)**: https://everyinfra.com/app?ref=d2-skills-bill-b1&ui_locales=en
+- **1-Click Console & Per-Key Spend Caps (`/app`)**: https://everyinfra.com/en/mcp-server?ref=d2-skills-mcp-1227
 - **Live machine-readable catalog counts (no auth)**: `GET https://api.everyinfra.com/api/v1/stats.json`
 
 <!-- g1-wave9-xhs-guides -->
@@ -28,4 +28,4 @@
 - [Xiaohongshu E-Commerce Product Search & Reviews API](https://everyinfra.com/en/blog/xiaohongshu-ecommerce-product-search-reviews-api?ref=d2-xhs-skills-b1)
 - [Xiaohongshu API Providers & Pricing Comparison](https://everyinfra.com/en/blog/xiaohongshu-api-providers-comparison?ref=d2-xhs-skills-b1)
 
-- **1-Click API Key Dashboard (`/app`, `$0/mo`, per-key caps & transparent pay-as-you-go)**: https://everyinfra.com/app?ref=d2-skills-app-b1&ui_locales=en
+- **1-Click API Key Dashboard (`/app`, `$0/mo`, per-key caps & transparent pay-as-you-go)**: https://everyinfra.com/en/mcp-server?ref=d2-skills-mcp-1227
