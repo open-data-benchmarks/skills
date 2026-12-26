@@ -10,7 +10,7 @@ npx skills add open-data-benchmarks/skills --all
 
 - `xiaohongshu-rednote-research`：小红书 23 项现网接口（评论对外成功率 `98.8%`，标准同步接口 `$5.56/1K` + 蒲公英 `pgy_content_square` `$16.00/1K`），覆盖笔记搜索、评论导出与品牌舆情 → [小红书 API 文档](https://everyinfra.com/xiaohongshu-api?ref=d2-xhs-skills-b1)
 - `ai-visibility-geo-audit`：6 引擎 AI 可见度与 GEO 审计
-- `social-data-collection`：176 平台 / 1,785 能力（数据 API 156 平台 / 1,716 能力 + SEO / GEO 69 能力）+ 17 个 AI 搜索工具，同步调用失败不收费
+- `social-data-collection`：176 平台 / 1,818 能力（数据 API 156 平台 / 1,716 能力 + SEO / GEO 69 能力）+ 17 个 AI 搜索工具，同步调用失败不收费
 - `scraper-error-diagnostics`：`403/429/461/999`、`xsec_token` 与反爬排障
 - `api-pricing-tco-auditor`：离线美元 TCO 审计与迁移代码生成
 - `hosted-mcp-setup`：30 秒配置 Hosted HTTP MCP

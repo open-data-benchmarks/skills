@@ -1,11 +1,11 @@
 # Open Data Benchmarks — All-in-One Agent Skills Pack (`npx skills add`)
 
-> **Source Verification & Automated CI Gate**: Every live catalog count (**176 platforms / 1,785 data capabilities (`Data APIs 156/1,716 + SEO / GEO 69`) · 17 AI search tools**), USD price, and billing rule is audited in [`docs/SOURCE-VERIFICATION.md`](./docs/SOURCE-VERIFICATION.md) and enforced on every commit by [`tests/validate_skills_evidence.py`](./tests/validate_skills_evidence.py) (`--strict` CI gate · [no-signup key from `$10` (`/en/prepaid`)](https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1) · agent spec [`auth.md`](https://everyinfra.com/auth.md) · or [sign-in `/app`](https://everyinfra.com/app?ref=d2-evid-a&ui_locales=en)).
+> **Source Verification & Automated CI Gate**: Every live catalog count (**176 platforms / 1,818 data capabilities (`Data APIs 156/1,749 + SEO / GEO 69`) · 17 AI search tools**), USD price, and billing rule is audited in [`docs/SOURCE-VERIFICATION.md`](./docs/SOURCE-VERIFICATION.md) and enforced on every commit by [`tests/validate_skills_evidence.py`](./tests/validate_skills_evidence.py) (`--strict` CI gate · [no-signup key from `$10` (`/en/prepaid`)](https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1) · agent spec [`auth.md`](https://everyinfra.com/auth.md) · or [sign-in `/app`](https://everyinfra.com/app?ref=d2-evid-a&ui_locales=en)).
 
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [USD Billing](./BILLING.md)
 
 <!-- direct-app-cta -->
-> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-skills-app-b1&ui_locales=en)** · Or grab a **no-signup instant Bearer key from `$10` USD** ([`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1), balance never expires, Failed sync calls aren't charged).
+> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-skills-app-b1&ui_locales=en)** · Or grab a **no-signup instant Bearer key from `$10` USD** ([`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1), balance never expires, Failed synchronous calls are not charged).
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Skills Pack](https://img.shields.io/badge/skills-22%20bundled-38BDF8.svg)](#included-skills)
 [![Zero Local Binaries](https://img.shields.io/badge/security-0%20bundled%20binaries%20%7C%20100%25%20auditable-3FB950.svg)](#included-skills)
@@ -23,14 +23,14 @@ Or install a single skill:
 npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 ```
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 176 platforms / 1,785 capabilities (`Data APIs 156/1,716 + SEO / GEO 69`) + 17 AI search tools. Failed sync calls aren't charged.
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 176 platforms / 1,818 capabilities (`Data APIs 156/1,749 + SEO / GEO 69`) + 17 AI search tools. Failed synchronous calls are not charged.
 
 ## Included Skills
 
 | Skill | What It Does | Works Offline ($0)? | Companion MCP / CLI |
 |---|---|---|---|
 | `ai-visibility-geo-audit` | 6-engine AI Visibility & GEO Audit (`$0.00125/answer` vs `$0.195` on Glasser.ai = **3.9× cheaper**; 30×6 = `$0.225`), `Named vs Named First`, Citation URL Leaderboard & Free Top-3 Hit List | Prompt matrix, scorer & TCO offline; live 6-engine optional | `npx -y ai-visibility-geo-audit mcp` |
-| `social-data-collection` | Structured data extraction across **176 platforms / 1,785 capabilities** (TikTok, Instagram, Xiaohongshu, Douyin, X, YouTube, LinkedIn, Amazon, Google Maps & Search) via 1 key or Hosted HTTP MCP | Schema & routing offline; live queries pay-as-you-go | Hosted HTTP MCP (`https://api.everyinfra.com/mcp`) |
+| `social-data-collection` | Structured data extraction across **176 platforms / 1,818 capabilities** (TikTok, Instagram, Xiaohongshu, Douyin, X, YouTube, LinkedIn, Amazon, Google Maps & Search) via 1 key or Hosted HTTP MCP | Schema & routing offline; live queries pay-as-you-go | Hosted HTTP MCP (`https://api.everyinfra.com/mcp`) |
 | `scraper-error-diagnostics` | Local triage for `403/429/461/999`, Cloudflare Turnstile, DataDome, `xsec_token`, TikTok `2483`/`X-Bogus`, Instagram `OAuthException`, TikHub & RapidAPI throttling | 100% offline deterministic | `npx -y scraper-antibot-diagnose-mcp mcp` |
 | `api-pricing-tco-auditor` | Offline USD cost audit & Python/Node/cURL code migration from Apify, Bright Data, SerpApi, Firecrawl, ScrapingBee, Outscraper & Glasser.ai | 100% offline deterministic | `npx -y apify-to-everyinfra-migrator mcp` |
 | `xiaohongshu-rednote-research` | Dedicated Xiaohongshu (RedNote) note search, nested comment export, Pugongying (`pgy_content_square` `$16.00/1K`) creator screening & brand sentiment (**23 live endpoints**, **`98.8%`** comments success rate, `$5.56/1K` std sync) | Schema & cost planning offline; live queries pay-as-you-go (`$0/mo`) | `npx -y xhs-url-debugger-cli` · [Xiaohongshu API](https://everyinfra.com/app?ref=d2-xhs-skills-b1&ui_locales=en) |
@@ -47,10 +47,10 @@ npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 | `geo-ai-readiness-audit` | **5-Dimension GEO AI Readiness Audit** (`robots.txt` AI crawlers + `/llms.txt` + JSON-LD entity graph + SSR HTML/Text ratio `>=300` words + canonical/meta-robots hygiene) scored `0–100` (Grades A–F) | All 5 dimensions 100% offline deterministic; live 6-engine citation verification optional (`$0.00125/answer`) | [AI Answers API](https://everyinfra.com/app?ref=d2-geo-cli-a&ui_locales=en) |
 | `opus-1m-video-context-pack` | Pack 50–200 YouTube, TikTok, Bilibili (`subtitles`/`transcript`/`danmaku`/`comments`) & Douyin transcripts into one **Opus 5.6 / Sonnet 5.6 `1M`-context** JSON bundle with USD budget math | SRT/VTT dedup & budget math 100% offline; live extraction `$0.56–$0.79/1K` | [Get API Key (`/app`)](https://everyinfra.com/app?ref=d2-opus1m-a&ui_locales=en) |
 | `seo-keywords-backlinks-aio-api` | **69 SEO / GEO capabilities** (`/market/search-seo`, incl. `keywords` Google Ads volume/CPC/KD/intent, `seo_domains` with **`ai_overview_reference`**, & `backlinks` 2019+ index; plus **17 AI search tools**; `$0/mo`) | Endpoint routing & TCO math 100% offline; live queries `$0.021–$0.224/call` | [Get API Key (`/app`)](https://everyinfra.com/app?ref=d2-seo17-a&ui_locales=en) |
-| `playwright-crawlee-403-antibot-fallback` | Diagnose Playwright Stealth / Crawlee Python / Cloudflare 403 / TLS fingerprint blocks & fall back cleanly to managed 176-platform / 1,785-capability API (`$0.56/1K`, `$0/mo`) | Offline 5-point triage & `scraper-antibot-diagnose-mcp` CLI; live extraction pay-as-you-go | [Anti-Bot Fallback (`/app`)](https://everyinfra.com/app?ref=d2-antibot-a-b1&ui_locales=en) |
+| `playwright-crawlee-403-antibot-fallback` | Diagnose Playwright Stealth / Crawlee Python / Cloudflare 403 / TLS fingerprint blocks & fall back cleanly to managed 176-platform / 1,818-capability API (`$0.56/1K`, `$0/mo`) | Offline 5-point triage & `scraper-antibot-diagnose-mcp` CLI; live extraction pay-as-you-go | [Anti-Bot Fallback (`/app`)](https://everyinfra.com/app?ref=d2-antibot-a-b1&ui_locales=en) |
 | `ai-search-citations-6-engines-geo` | Track brand mentions & clickable citations across 6 AI engines (ChatGPT, Perplexity, Gemini, Claude, Copilot, Google AIO) via **69** `/market/search-seo` SEO / GEO capabilities + **17** AI search tools (replacing `$99–$499/mo` GEO SaaS) | Offline 3-column scoring & budget math; live 6-engine queries pay-as-you-go | [6-Engine GEO (`/app`)](https://everyinfra.com/app?ref=d2-geo6-a-b1&ui_locales=en) |
 | `keyword-research-without-google-ads-api` | Dual-track AI keyword research for developers blocked by Google Ads API Basic Access review, inactive spend, or `1 QPS` caps — routing to **`69` `/market/search-seo` SEO / GEO capabilities** (`keywords` volume/ideas/KD/intent, `seo_domains` `ai_overview_reference`, `backlinks`) + **`17` AI search tools** (`$0/mo` USD) | Dual-track blueprint & schema discovery offline; live queries `$0.021–$0.224/call` | [Keywords API (`/app`)](https://everyinfra.com/app?ref=d2-gadskw-a-b1&ui_locales=en) |
-| `llm-json-drift-vs-deterministic-api` | Diagnose LLM JSON schema drift, malformed/truncated outputs & billed retry storms (`Opus 5.6 $434.80` vs deterministic JSON `$5.60` / 10K) across **`176` platforms / `1,785` capabilities + `17` AI search tools** (`$0/mo` USD) | 6-mode drift audit & retry-billing math offline (`mcpslim json-drift`); instant no-signup key from `$10` | [No-Signup Key (`/en/prepaid`)](https://everyinfra.com/en/prepaid?ref=d2-pf-jsondrift-b1) · [`auth.md`](https://everyinfra.com/auth.md) |
+| `llm-json-drift-vs-deterministic-api` | Diagnose LLM JSON schema drift, malformed/truncated outputs & billed retry storms (`Opus 5.6 $434.80` vs deterministic JSON `$5.60` / 10K) across **`176` platforms / `1,818` capabilities + `17` AI search tools** (`$0/mo` USD) | 6-mode drift audit & retry-billing math offline (`mcpslim json-drift`); instant no-signup key from `$10` | [No-Signup Key (`/en/prepaid`)](https://everyinfra.com/en/prepaid?ref=d2-pf-jsondrift-b1) · [`auth.md`](https://everyinfra.com/auth.md) |
 
 <!-- free-browser-transcript-tools -->
 ## Try in Browser Without Signup (Free Video Transcript Tools)
@@ -62,7 +62,7 @@ Test video caption extraction directly in your browser with zero signup or credi
 
 ## Hosted HTTP MCP (Zero Local Install)
 
-Pair these skills with the hosted remote MCP endpoint (176 platforms / 1,785 capabilities + 17 AI search tools, USD pay-as-you-go, `$0` monthly floor, per-key spend caps, Failed sync calls aren't charged):
+Pair these skills with the hosted remote MCP endpoint (176 platforms / 1,818 capabilities + 17 AI search tools, USD pay-as-you-go, `$0` monthly floor, per-key spend caps, Failed synchronous calls are not charged):
 
 ```json
 {
@@ -82,7 +82,7 @@ Get a pay-as-you-go API key (`$0` monthly commitment): [everyinfra.com/app](http
 
 ## Inspect Live Catalog & Instant Pay-As-You-Go Key (No Monthly Subscription)
 
-Inspect live platform/capability counts with zero authentication, or obtain a no-signup Bearer API key from `$10` USD at [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1) (agent payment spec: [`/auth.md`](https://everyinfra.com/auth.md); balance never expires; Failed sync calls aren't charged):
+Inspect live platform/capability counts with zero authentication, or obtain a no-signup Bearer API key from `$10` USD at [`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1) (agent payment spec: [`/auth.md`](https://everyinfra.com/auth.md); balance never expires; Failed synchronous calls are not charged):
 ```bash
 # 1. Inspect live platform/capability counts & USD tiers (no auth)
 curl -sS https://api.everyinfra.com/api/v1/stats.json

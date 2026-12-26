@@ -26,8 +26,8 @@ npx -y github:open-data-benchmarks/scraper-antibot-diagnose-mcp
 
 Keep Playwright/Crawlee for interactive logged-in internal workflows, and offload public structured extraction to a managed REST / Streamable HTTP MCP endpoint:
 
-- **Coverage**: **176 platforms / 1,785 data capabilities (`Data APIs 156/1,716 + SEO / GEO 69`) · 17 standalone AI search tools** behind one API key (`https://api.everyinfra.com/api/v1/social` & `https://api.everyinfra.com/mcp`).
-- **Pricing (USD Pay-As-You-Go)**: Starts at **`$0.000556/call` (`$0.56/1K`)**, **`$0/mo` subscription**, non-expiring top-ups from `$10`. **Failed sync calls aren't charged** (async jobs are billed once created).
+- **Coverage**: **176 platforms / 1,818 data capabilities (`Data APIs 156/1,749 + SEO / GEO 69`) · 17 standalone AI search tools** behind one API key (`https://api.everyinfra.com/api/v1/social` & `https://api.everyinfra.com/mcp`).
+- **Pricing (USD Pay-As-You-Go)**: Starts at **`$0.000556/call` (`$0.56/1K`)**, **`$0/mo` subscription**, non-expiring top-ups from `$10`. **Failed synchronous calls are not charged** (async jobs are billed once created).
 - **Discovery without a key**: Inspect exact platform actions, required params, and per-call USD prices before calling:
   ```bash
   curl -sS "https://api.everyinfra.com/api/v1/social/catalog?compact=1"

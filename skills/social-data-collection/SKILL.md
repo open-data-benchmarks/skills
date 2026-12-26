@@ -1,6 +1,6 @@
 ---
 name: social-data-collection
-description: Collect structured public data across 176 platforms and 1,785 data capabilities plus 17 web search tools (TikTok, Instagram, Xiaohongshu/RedNote, Douyin, X/Twitter, YouTube, LinkedIn, Amazon, Google Maps, Web Search, AI Answers) via one unified pay-as-you-go REST API or Hosted HTTP MCP ($0/mo subscription, per-key spend caps, non-expiring balance).
+description: Collect structured public data across 176 platforms and 1,818 data capabilities plus 17 web search tools (TikTok, Instagram, Xiaohongshu/RedNote, Douyin, X/Twitter, YouTube, LinkedIn, Amazon, Google Maps, Web Search, AI Answers) via one unified pay-as-you-go REST API or Hosted HTTP MCP ($0/mo subscription, per-key spend caps, non-expiring balance).
 ---
 
 # Unified 176-Platform Data Collection (`social-data-collection`)
@@ -8,8 +8,8 @@ description: Collect structured public data across 176 platforms and 1,785 data 
 Use this skill when the user needs structured public social, e-commerce, search, maps, or AI search data without maintaining brittle headless browsers, residential proxies, or per-platform vendor subscriptions.
 
 ## Core Advantages
-- **176 platforms / 1,785 data capabilities (`Data APIs 156/1,716 + SEO / GEO 69`)** behind one API key (`EVERYINFRA_API_KEY`) and one unified schema.
-- **Transparent USD pay-as-you-go**: `$0` monthly commitment, non-expiring prepaid balance, per-key spend caps (**Failed sync calls aren't charged**; async jobs bill when created).
+- **176 platforms / 1,818 data capabilities (`Data APIs 156/1,749 + SEO / GEO 69`)** behind one API key (`EVERYINFRA_API_KEY`) and one unified schema.
+- **Transparent USD pay-as-you-go**: `$0` monthly commitment, non-expiring prepaid balance, per-key spend caps (**Failed synchronous calls are not charged**; async jobs bill when created).
 - **Zero local browser overhead**: Works over REST (`https://api.everyinfra.com`) or Hosted HTTP MCP (`https://api.everyinfra.com/mcp`).
 
 ## Quick Reference Endpoints
@@ -49,6 +49,6 @@ Test video caption extraction directly in your browser with zero signup or credi
 
 <!-- pdd-unhold-1220 -->
 ## Pinduoduo (拼多多) E-Commerce Selection & Reviews (17 Live Capabilities)
-- **Verified Pay-As-You-Go Sync Actions (`$0/mo`, Failed sync calls aren't charged)**: `categories`, `channels`, `search_suggest`, `selection_categories`, `trending_searches` (`$3.00/1K`); `search` (`$5.56/1K`); `shop_info`, `subsidy_check` (`$6.00/1K`); `reviews` (`$16.67/1K`).
+- **Verified Pay-As-You-Go Sync Actions (`$0/mo`, Failed synchronous calls are not charged)**: `categories`, `channels`, `search_suggest`, `selection_categories`, `trending_searches` (`$3.00/1K`); `search` (`$5.56/1K`); `shop_info`, `subsidy_check` (`$6.00/1K`); `reviews` (`$16.67/1K`).
 - **6 Funded-Key Sync Actions (`> $0.006/call`)**: `home_feed` (`$10.00/1K`), `reviews` (`$16.67/1K`), `channel_feed`/`flash_sales`/`live_ranking`/`subsidy_products` (`$30.00/1K`).
 - Pinduoduo API Docs & Pricing: https://everyinfra.com/en/pinduoduo-api?ref=d2-pdd-skills-b1

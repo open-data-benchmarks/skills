@@ -9,7 +9,7 @@ Use this skill when auditing how AI search engines recommend a brand, benchmarki
 
 ## Pricing Benchmark (USD)
 - **10 prompts × 4 engines (40 rows)**: **5 cents (`40 × $0.00125`)** via EveryInfra `ai_answers` vs **`$0.195`** on Glasser.ai (**3.9× cheaper / -74.4%**).
-- **30 prompts × 6 engines (180 rows)**: **`$0.225`** total (`$0` monthly floor; **Failed sync calls aren't charged**; async jobs billed once created).
+- **30 prompts × 6 engines (180 rows)**: **`$0.225`** total (`$0` monthly floor; **Failed synchronous calls are not charged**; async jobs billed once created).
 - **vs Monthly GEO SaaS** (Otterly.ai `$189`, Peec AI `$199`, AthenaHQ `$295`, Profound `$499/mo`): **99%+ savings**.
 
 ## Execution Workflow
