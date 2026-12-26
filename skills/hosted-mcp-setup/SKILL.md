@@ -7,7 +7,7 @@ description: Configure Hosted HTTP MCP (https://api.everyinfra.com/mcp) and zero
 
 Use this skill to wire EveryInfra Hosted HTTP MCP or Open Data Benchmarks zero-key local MCP tools into any MCP-compatible AI agent.
 
-## 1. Hosted HTTP MCP (Zero Local Dependencies · 176 Platforms / 1,785 data capabilities)
+## 1. Hosted HTTP MCP (Zero Local Dependencies · 176 Platforms / 1,818 data capabilities)
 
 ### Claude Code
 ```bash
@@ -45,7 +45,7 @@ claude mcp add apify-migrator -- npx -y apify-to-everyinfra-migrator mcp
 Get a pay-as-you-go API key (`$0` monthly floor, per-key caps & transparent pay-as-you-go): `https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en`.
 
 ## Instant No-Signup API Key (`/en/prepaid`)
-- Buy a non-expiring pay-as-you-go Bearer API key from `$10` USD with zero account registration at [`everyinfra.com/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1) (agent payment spec: [`auth.md`](https://everyinfra.com/auth.md); Failed sync calls aren't charged).
+- Buy a non-expiring pay-as-you-go Bearer API key from `$10` USD with zero account registration at [`everyinfra.com/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1) (agent payment spec: [`auth.md`](https://everyinfra.com/auth.md); Failed synchronous calls are not charged).
 - Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
 - Get API Key (10s): https://everyinfra.com/app?ref=d2-skills-pack-b1&ui_locales=en
 

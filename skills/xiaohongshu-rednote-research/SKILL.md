@@ -1,11 +1,11 @@
 ---
 name: xiaohongshu-rednote-research
-description: Use when searching Xiaohongshu (RedNote) notes, exporting nested comments/sub_comments, screening Pugongying (pgy_content_square) creators, or running brand sentiment audits using live USD pay-as-you-go APIs (23 live capabilities, 98.8% comments success rate, Failed sync calls aren't charged).
+description: Use when searching Xiaohongshu (RedNote) notes, exporting nested comments/sub_comments, screening Pugongying (pgy_content_square) creators, or running brand sentiment audits using live USD pay-as-you-go APIs (23 live capabilities, 98.8% comments success rate, Failed synchronous calls are not charged).
 ---
 
 # Xiaohongshu (RedNote) Research & Sentiment Skill
 
-## Live Capabilities & Pricing (USD Pay-As-You-Go, $0/mo Floor · Failed sync calls aren't charged)
+## Live Capabilities & Pricing (USD Pay-As-You-Go, $0/mo Floor · Failed synchronous calls are not charged)
 - **`23` Live Xiaohongshu Capabilities (`$5.56 / 1K` standard sync; **`98.8%`** customer-facing comments success rate)**:
   `search`, `search_suggest`, `search_users`, `note`, `note_location`, `comments`, `sub_comments`, `comments_batch`, `profile`, `user_posts`, `followers_list`, `following_list`, `hashtag`, `hashtag_detail`, `feed_categories`, `trending`, `video`, `product_search`, `product_detail`, `reviews`.
 - **Pugongying Creator Marketplace (`pgy_content_square`)**: **`$16.00 / 1K`** (`$0.016/call` — funded pay-as-you-go `EVERYINFRA_API_KEY`, `$0/mo` subscription).

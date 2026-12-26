@@ -1,6 +1,6 @@
-# Transparent Pay-As-You-Go USD Billing — 176 platforms / 1,785 capabilities
+# Transparent Pay-As-You-Go USD Billing — 176 platforms / 1,818 capabilities
 
-> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from `$0.56/1K`, `$0/mo` subscription, per-key spend caps, non-expiring balance; Failed sync calls aren't charged).**
+> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from `$0.56/1K`, `$0/mo` subscription, per-key spend caps, non-expiring balance; Failed synchronous calls are not charged).**
 
 ## Representative Live Sync Endpoint Rates (USD)
 | Platform / Workflow | Live Rate (USD) | Billing Model |
@@ -10,7 +10,7 @@
 | Web Scraping / Markdown (`web.scrape` / `web_reader`, Firecrawl replacement) | **`$0.69 / 1K`** | Pay-as-you-go USD, `$0/mo` |
 | Xiaohongshu / RedNote (`23` live capabilities; `98.8%` comments success rate) | **`$5.56 / 1K`** standard sync (`$16.00 / 1K` `pgy_content_square`) | Pay-as-you-go USD, `$0/mo` |
 | Pinduoduo / 拼多多 (`17` live capabilities: `search`, `categories`, `channels`, `search_suggest`, `selection_categories`, `trending_searches`, `shop_info`, `subsidy_check`, `reviews`, etc.) | **`$3.00–$30.00 / 1K`** | Pay-as-you-go USD, `$0/mo` |
-| Failed sync calls | **Not charged** | Failed sync calls aren't charged |
+| Failed sync calls | **Not charged** | Failed synchronous calls are not charged |
 
 ## Instant Pay-As-You-Go Access (No Monthly Subscription)
 - **No-signup instant key (from `$10` USD, balance never expires)**: https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1 (agent spec: https://everyinfra.com/auth.md)

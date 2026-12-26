@@ -13,7 +13,7 @@ Teams building **Voyager / GPT-Ada-style** long-horizon coding agents hit two bo
 2. **Runaway credit burn**: Fixed monthly subscriptions either hard-cap at peak sprint time or charge runaway overages when a coding loop retries in the background.
 
 ## Recommended Streamable HTTP MCP Setup (Zero Local Install)
-Connect one remote Streamable HTTP MCP endpoint (`https://api.everyinfra.com/mcp`, 10 compact tools to keep startup token overhead low — or `/mcp/all` for 25 tools) backed by **176 platforms / 1,785 data capabilities (`Data APIs 156/1,716 + SEO / GEO 69`) + 17 AI search tools** (`web`, `read`, `crawl`, `harvest` at `$0.69/1K`, data from `$0.56/1K`, `$0/mo` subscription, non-expiring USD balance, **per-key spend caps**):
+Connect one remote Streamable HTTP MCP endpoint (`https://api.everyinfra.com/mcp`, 10 compact tools to keep startup token overhead low — or `/mcp/all` for 25 tools) backed by **176 platforms / 1,818 data capabilities (`Data APIs 156/1,749 + SEO / GEO 69`) + 17 AI search tools** (`web`, `read`, `crawl`, `harvest` at `$0.69/1K`, data from `$0.56/1K`, `$0/mo` subscription, non-expiring USD balance, **per-key spend caps**):
 - Dashboard & Per-Key Cap Setup: [https://everyinfra.com/app?ref=d2-gpt-ada-a&ui_locales=en](https://everyinfra.com/app?ref=d2-gpt-ada-a&ui_locales=en)
 - Full API & MCP Docs: [https://everyinfra.com/app?ref=d2-gpt-ada-a&ui_locales=en](https://everyinfra.com/app?ref=d2-gpt-ada-a&ui_locales=en)
 
