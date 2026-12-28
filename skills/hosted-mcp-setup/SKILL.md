@@ -7,7 +7,7 @@ description: Configure Hosted HTTP MCP (https://api.everyinfra.com/mcp) and zero
 
 Use this skill to wire EveryInfra Hosted HTTP MCP or Open Data Benchmarks zero-key local MCP tools into any MCP-compatible AI agent.
 
-## 1. Hosted HTTP MCP (Zero Local Dependencies · 176 Platforms / 1,820 data capabilities)
+## 1. Hosted HTTP MCP (Zero Local Dependencies · 176 Platforms / 1,826 data capabilities)
 
 ### Claude Code
 ```bash
