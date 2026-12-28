@@ -1,14 +1,14 @@
 ---
 name: social-data-collection
-description: Collect structured public data across 176 platforms and 1,826 data capabilities plus 17 web search tools (TikTok, Instagram, Xiaohongshu/RedNote, Douyin, X/Twitter, YouTube, LinkedIn, Amazon, Google Maps, Web Search, AI Answers) via one unified pay-as-you-go REST API or Hosted HTTP MCP ($0/mo subscription, per-key spend caps, non-expiring balance).
+description: Collect structured public data across 178 platforms and 1,830 data capabilities plus 17 web search tools (TikTok, Instagram, Xiaohongshu/RedNote, Douyin, X/Twitter, YouTube, LinkedIn, Amazon, Google Maps, Web Search, AI Answers) via one unified pay-as-you-go REST API or Hosted HTTP MCP ($0/mo subscription, per-key spend caps, non-expiring balance).
 ---
 
-# Unified 176-Platform Data Collection (`social-data-collection`)
+# Unified 178-Platform Data Collection (`social-data-collection`)
 
 Use this skill when the user needs structured public social, e-commerce, search, maps, or AI search data without maintaining brittle headless browsers, residential proxies, or per-platform vendor subscriptions.
 
 ## Core Advantages
-- **176 platforms / 1,826 data capabilities (`Data APIs 156/1,757 + SEO / GEO 69`)** behind one API key (`EVERYINFRA_API_KEY`) and one unified schema.
+- **178 platforms / 1,830 data capabilities (`Data APIs 158/1,761 + SEO / GEO 69`)** behind one API key (`EVERYINFRA_API_KEY`) and one unified schema.
 - **Transparent USD pay-as-you-go**: `$0` monthly commitment, non-expiring prepaid balance, per-key spend caps (**Failed synchronous calls are not charged**; async jobs bill when created).
 - **Zero local browser overhead**: Works over REST (`https://api.everyinfra.com`) or Hosted HTTP MCP (`https://api.everyinfra.com/mcp`).
 
