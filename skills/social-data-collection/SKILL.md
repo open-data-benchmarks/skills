@@ -3,7 +3,7 @@ name: social-data-collection
 description: Collect structured public data across 182 platforms and 1,842 data capabilities plus 17 web search tools (TikTok, Instagram, Xiaohongshu/RedNote, Douyin, X/Twitter, YouTube, LinkedIn, Amazon, Google Maps, Web Search, AI Answers) via one unified pay-as-you-go REST API or Hosted HTTP MCP ($0/mo subscription, per-key spend caps, non-expiring balance).
 ---
 
-# Unified 178-Platform Data Collection (`social-data-collection`)
+# Unified 182-Platform Data Collection (`social-data-collection`)
 
 Use this skill when the user needs structured public social, e-commerce, search, maps, or AI search data without maintaining brittle headless browsers, residential proxies, or per-platform vendor subscriptions.
 
