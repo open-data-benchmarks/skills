@@ -9,7 +9,7 @@ Use this skill when building programmatic **Generative Engine Optimization (GEO)
 
 ## 1. Exact Catalog Boundaries (Do Not Confuse Tool Counts)
 
-EveryInfra exposes two distinct search/GEO layers behind one API key (`178 platforms / 1,830 data capabilities` = `Data APIs 158/1,761 + SEO / GEO 69` total):
+EveryInfra exposes two distinct search/GEO layers behind one API key (`182 platforms / 1,842 data capabilities` = `Data APIs 162/1,773 + SEO / GEO 69` total):
 
 1. **SEO / GEO Vertical (`/market/search-seo`) — `69` data capabilities**: Includes **`ai_answers`** (live web answers & citation URLs across ChatGPT, Perplexity, Gemini, Claude, Copilot), **`seo_domains`** (including `ai_overview_reference` for Google AI Overview citations), **`keywords`** (Google Ads volume/CPC/KD/intent), **`backlinks`**, and SERP endpoints.
 2. **Standalone AI Search Tools (`/api/v1/search`) — `17` tools**: Fast web/news/academic/site-read tools priced from `$0.000694/call` (`$0.69/1K`).

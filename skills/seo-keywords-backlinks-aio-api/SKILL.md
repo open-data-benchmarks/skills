@@ -9,7 +9,7 @@ Use this skill when an AI agent or SEO engineering pipeline needs **real Google 
 
 ## 1. 17 Newly Added SEO Endpoints Inside the 94-Capability `/market/search-seo` Category (`$0/mo` Floor)
 
-Unified REST (`POST https://api.everyinfra.com/api/v1/social`) and stateless HTTPS Remote MCP (`https://api.everyinfra.com/mcp`, `Authorization: Bearer <KEY>`, per-key USD spend caps) across **178 platforms / 1,830 data capabilities (`Data APIs 158/1,761 + SEO / GEO 69`) + 17 AI search tools** (Failed synchronous calls are not charged):
+Unified REST (`POST https://api.everyinfra.com/api/v1/social`) and stateless HTTPS Remote MCP (`https://api.everyinfra.com/mcp`, `Authorization: Bearer <KEY>`, per-key USD spend caps) across **182 platforms / 1,842 data capabilities (`Data APIs 162/1,773 + SEO / GEO 69`) + 17 AI search tools** (Failed synchronous calls are not charged):
 
 ### A. Keywords API (`platform: "keywords"`, 5 endpoints)
 | Action | Verified Cost (USD / call) | What It Returns |

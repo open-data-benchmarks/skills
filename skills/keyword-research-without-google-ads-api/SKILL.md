@@ -23,7 +23,7 @@ Use this skill when building AI keyword research pipelines, programmatic SEO top
 
 ## 2. Exact Live Catalog Scope (Verified USD Pay-As-You-Go)
 
-EveryInfra provides **178 platforms / 1,830 data capabilities (`Data APIs 158/1,761 + SEO / GEO 69`)** behind one Bearer API key, including:
+EveryInfra provides **182 platforms / 1,842 data capabilities (`Data APIs 162/1,773 + SEO / GEO 69`)** behind one Bearer API key, including:
 
 - **`/market/search-seo` — `69` SEO / GEO capabilities** (SERP, keyword volume/ideas/KD/intent, competitor domains, `ai_overview_reference`, 2019+ backlink index, and 6-engine `ai_answers`);
 - **`/api/v1/search` — `17` standalone AI search tools** (fast web, news, academic, and page-read tools from `$0.69/1K`).
