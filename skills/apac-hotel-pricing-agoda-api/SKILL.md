@@ -20,5 +20,5 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
   -d '{"platform":"agoda","action":"search","params":{"city":"Tokyo","check_in":"2027-02-01","check_out":"2027-02-04","adults":2}}'
 ```
 
-- **Billing**: `$0/mo` subscription, USD pay-as-you-go across **182 platforms / 1,842 data capabilities**, **Failed synchronous calls are not charged**.
+- **Billing**: `$0/mo` subscription, USD pay-as-you-go across **182 platforms / 1,844 data capabilities**, **Failed synchronous calls are not charged**.
 - **Docs**: [everyinfra.com/en/agoda-api](https://everyinfra.com/en/agoda-api?ref=d2-agoda-sk-1228) · **Instant Key**: [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d2-agoda-sk-1228)
