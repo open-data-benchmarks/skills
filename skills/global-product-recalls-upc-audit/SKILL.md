@@ -24,5 +24,5 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
   -d '{"platform":"product_recalls","action":"identifier_search","params":{"identifier":"012345678905","limit":10}}'
 ```
 
-- **Billing**: `$0/mo` subscription, USD pay-as-you-go across **182 platforms / 1,844 data capabilities**, **Failed synchronous calls are not charged**.
+- **Billing**: `$0/mo` subscription, USD pay-as-you-go across **183 platforms / 1,872 data capabilities**, **Failed synchronous calls are not charged**.
 - **Docs**: [everyinfra.com/en/product-recalls-api](https://everyinfra.com/en/product-recalls-api?ref=d2-recall-sk-1228) · **Instant Key**: [everyinfra.com/en/prepaid](https://everyinfra.com/en/prepaid?ref=d2-recall-sk-1228)
