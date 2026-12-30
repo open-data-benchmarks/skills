@@ -9,7 +9,7 @@ Use this skill when a Reddit research, social listening, or OSINT pipeline is di
 
 ## Verified Live Reddit Endpoint Mapping (`POST https://api.everyinfra.com/api/v1/social`)
 
-All rates verified against live `GET https://api.everyinfra.com/api/v1/social/catalog?platform=reddit` (`183` platforms / `1,873` capabilities = `Data APIs 163/1,804 + SEO / GEO 69` + `17` AI search tools · `$0/mo` subscription · **Failed synchronous calls are not charged**):
+All rates verified against live `GET https://api.everyinfra.com/api/v1/social/catalog?platform=reddit` (`184` platforms / `1,903` capabilities = `Data APIs 164/1,832 + SEO / GEO 71` + `17` AI search tools · `$0/mo` subscription · **Failed synchronous calls are not charged**):
 
 | Common PullPush / Arctic Shift Task | `platform: "reddit"` `action` | Verified Rate (USD / 1K) |
 |---|---|---|

@@ -1,6 +1,6 @@
 ---
 name: seo-keywords-backlinks-aio-api
-description: "Query 69 SEO / GEO capabilities (/market/search-seo) including pay-as-you-go Keyword, Domain (ai_overview_reference), and 2019+ Backlink endpoints plus 17 AI search tools (/api/v1/search) with $0/mo subscription."
+description: "Query 71 SEO / GEO capabilities (/market/search-seo) including pay-as-you-go Keyword, Domain (ai_overview_reference), and 2019+ Backlink endpoints plus 17 AI search tools (/api/v1/search) with $0/mo subscription."
 ---
 
 # SEO / GEO API (`69` Capabilities · `keywords` / `seo_domains` / `backlinks` / `ai_answers` + `17` AI Search Tools)
@@ -9,7 +9,7 @@ Use this skill when an AI agent or SEO engineering pipeline needs **real Google 
 
 ## 1. 17 Newly Added SEO Endpoints Inside the 94-Capability `/market/search-seo` Category (`$0/mo` Floor)
 
-Unified REST (`POST https://api.everyinfra.com/api/v1/social`) and stateless HTTPS Remote MCP (`https://api.everyinfra.com/mcp`, `Authorization: Bearer <KEY>`, per-key USD spend caps) across **183 platforms / 1,873 data capabilities (`Data APIs 163/1,804 + SEO / GEO 69`) + 17 AI search tools** (Failed synchronous calls are not charged):
+Unified REST (`POST https://api.everyinfra.com/api/v1/social`) and stateless HTTPS Remote MCP (`https://api.everyinfra.com/mcp`, `Authorization: Bearer <KEY>`, per-key USD spend caps) across **184 platforms / 1,903 data capabilities (`Data APIs 164/1,832 + SEO / GEO 71`) + 17 AI search tools** (Failed synchronous calls are not charged):
 
 ### A. Keywords API (`platform: "keywords"`, 5 endpoints)
 | Action | Verified Cost (USD / call) | What It Returns |

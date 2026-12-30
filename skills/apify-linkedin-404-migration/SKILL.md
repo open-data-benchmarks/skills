@@ -9,7 +9,7 @@ Use this skill when an existing LinkedIn Actor or scraping workflow returns **`H
 
 ## Verified Live LinkedIn Endpoint Mapping (`POST https://api.everyinfra.com/api/v1/social`)
 
-All rates verified against live `GET https://api.everyinfra.com/api/v1/social/catalog?platform=linkedin` (`183` platforms / `1,873` capabilities = `Data APIs 163/1,804 + SEO / GEO 69` + `17` AI search tools · `$0/mo` subscription · **Failed synchronous calls are not charged**):
+All rates verified against live `GET https://api.everyinfra.com/api/v1/social/catalog?platform=linkedin` (`184` platforms / `1,903` capabilities = `Data APIs 164/1,832 + SEO / GEO 71` + `17` AI search tools · `$0/mo` subscription · **Failed synchronous calls are not charged**):
 
 | Common LinkedIn Scraping Task | `platform: "linkedin"` `action` | Verified Rate (USD / 1K) |
 |---|---|---|
