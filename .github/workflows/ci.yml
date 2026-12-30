@@ -14,11 +14,11 @@ jobs:
       - name: Run automated evidence, inventory & supply-chain gate
         run: |
           python3 tests/validate_skills_evidence.py --strict
-          python3 -m unittest tests/test_skill29_google_jobs_migrator.py
+          python3 -m unittest tests/test_skill29_google_jobs_migrator.py tests/test_skill30_apify_hosted_mcp_migrator.py
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
       - name: Verify skills.sh CLI discovery
         run: |
           OUT=$(NO_COLOR=1 npx -y skills add . --list 2>&1)
           echo "$OUT"
-          printf "%s\n" "$OUT" | sed -E 's/\x1b\[[0-9;]*m//g' | grep -Eq "Found 29 skills"
+          printf "%s\n" "$OUT" | sed -E 's/\x1b\[[0-9;]*m//g' | grep -Eq "Found 30 skills"
