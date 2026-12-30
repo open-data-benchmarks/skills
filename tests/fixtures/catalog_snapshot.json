@@ -1,7 +1,7 @@
 {
-  "verified_at_sgt": "2026-12-30 06:20 SGT",
-  "verified_at_utc": "2026-12-29 22:20 UTC",
-  "expected_skill_count": 25,
+  "verified_at_sgt": "2026-12-30 15:00 SGT",
+  "verified_at_utc": "2026-12-30 07:00 UTC",
+  "expected_skill_count": 26,
   "live_catalog": {
     "platforms": 183,
     "data_capabilities": 1872,

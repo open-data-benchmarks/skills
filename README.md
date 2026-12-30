@@ -7,11 +7,11 @@
 <!-- direct-app-cta -->
 > **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/en/mcp-server?ref=d2-skills-mcp-1227)** · Or grab a **no-signup instant Bearer key from `$10` USD** ([`/en/prepaid`](https://everyinfra.com/en/prepaid?ref=d2-pf-skills-b1), balance never expires, Failed synchronous calls are not charged).
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
-[![Skills Pack](https://img.shields.io/badge/skills-25%20bundled-38BDF8.svg)](#included-skills)
+[![Skills Pack](https://img.shields.io/badge/skills-26%20bundled-38BDF8.svg)](#included-skills)
 [![Zero Local Binaries](https://img.shields.io/badge/security-0%20bundled%20binaries%20%7C%20100%25%20auditable-3FB950.svg)](#included-skills)
 [![Zero Subscription](https://img.shields.io/badge/pricing-USD%20pay--as--you--go%20%7C%20%240%2Fmo-3FB950.svg)](https://everyinfra.com/en/mcp-server?ref=d2-skills-mcp-1227)
 
-Install **25 production-ready, 100% auditable Markdown skills (zero bundled `node_modules`, zero auto-run install scripts — incl. Qovia Xiaohongshu `HTTP 410` Migration, 69 SEO / GEO Capabilities (Keyword/Domain/Backlink/AI Answers endpoints), Opus 5.6 1M Video Context Packing, 5-Dimension GEO AI Readiness Audit, RFC 9309 22-Bot AI Crawler Audit, Claude 5.6 MCP Cost Auditor, `LeaderboardCoup` Skill Security Audit, TwitterAPI.io/kaitoeasyapi 410, Google CSE 2027, Grade-A SSR & 3-column GEO, `llms.txt` 404, agentic coding, Telegram, scraper diagnostics & TCO)** into **Codex CLI, Claude Code, Cursor, Cline, Windsurf, or OpenClaw** in one command:
+Install **26 production-ready, 100% auditable Markdown skills (zero bundled `node_modules`, zero auto-run install scripts — incl. Apify LinkedIn `HTTP 404` Migration, Qovia Xiaohongshu `HTTP 410` Migration, 69 SEO / GEO Capabilities (Keyword/Domain/Backlink/AI Answers endpoints), Opus 5.6 1M Video Context Packing, 5-Dimension GEO AI Readiness Audit, RFC 9309 22-Bot AI Crawler Audit, Claude 5.6 MCP Cost Auditor, `LeaderboardCoup` Skill Security Audit, TwitterAPI.io/kaitoeasyapi 410, Google CSE 2027, Grade-A SSR & 3-column GEO, `llms.txt` 404, agentic coding, Telegram, scraper diagnostics & TCO)** into **Codex CLI, Claude Code, Cursor, Cline, Windsurf, or OpenClaw** in one command:
 
 ```bash
 npx skills add open-data-benchmarks/skills --all
@@ -55,6 +55,7 @@ npx skills add open-data-benchmarks/skills --skill ai-visibility-geo-audit
 
 | `global-product-recalls-upc-audit` | Screen US CPSC, UK OPSS & EU Safety Gate (RAPEX) consumer product recalls by UPC/EAN/ASIN/SKU across **10 live sync endpoints** (`$0.56–$3.00/1K`, `$0/mo`) | Offline GS1 check-digit & schema audit; live lookup pay-as-you-go | [Product Recalls API](https://everyinfra.com/en/product-recalls-api?ref=d2-recall-sk-1228) |
 | `apac-hotel-pricing-agoda-api` | Query APAC nightly pre-tax & post-tax hotel rates, `city_search`, and 10-point guest reviews via **3 live Agoda sync endpoints** (`$0.56/1K`, `$0/mo`) | Offline tax-spread math; live Agoda queries pay-as-you-go | [Agoda API](https://everyinfra.com/en/agoda-api?ref=d2-agoda-sk-1228) |
+| `apify-linkedin-404-migration` | Migrate pipelines hit by **HTTP 404 or discontinued Apify LinkedIn Actors** to **16 live LinkedIn endpoints** (`person_profile` `$0.78/1K`, `company_profile`/`jobs`/`profile_search` `$0.56/1K`, `$0/mo`, `Failed synchronous calls are not charged`) | Offline endpoint/param mapping & TCO audit (`apify-to-everyinfra-migrator`); live queries pay-as-you-go | [LinkedIn API](https://everyinfra.com/en/linkedin-api?ref=d2-apify-li404-b1) |
 
 <!-- free-browser-transcript-tools -->
 ## Try in Browser Without Signup (Free Video Transcript Tools)
