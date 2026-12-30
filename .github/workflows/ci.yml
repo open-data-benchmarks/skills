@@ -14,11 +14,11 @@ jobs:
       - name: Run automated evidence, inventory & supply-chain gate
         run: |
           python3 tests/validate_skills_evidence.py --strict
-          python3 -m unittest tests/test_skill29_google_jobs_migrator.py tests/test_skill30_apify_hosted_mcp_migrator.py tests/test_skill31_tiktok_ig_pipeline.py tests/test_skill32_google_maps_local_seo_migrator.py tests/test_skill33_ecommerce_4in1_migrator.py tests/test_skill34_aso_app_store_play_migrator.py tests/test_skill35_str_realestate_migrator.py tests/test_skill36_hiring_signals_3in1_migrator.py tests/test_skill37_ad_creative_social_video_migrator.py tests/test_skill38_osint_threat_intel_migrator.py tests/test_skill39_china_social_5in1_migrator.py
+          python3 -m unittest tests/test_skill29_google_jobs_migrator.py tests/test_skill30_apify_hosted_mcp_migrator.py tests/test_skill31_tiktok_ig_pipeline.py tests/test_skill32_google_maps_local_seo_migrator.py tests/test_skill33_ecommerce_4in1_migrator.py tests/test_skill34_aso_app_store_play_migrator.py tests/test_skill35_str_realestate_migrator.py tests/test_skill36_hiring_signals_3in1_migrator.py tests/test_skill37_ad_creative_social_video_migrator.py tests/test_skill38_osint_threat_intel_migrator.py tests/test_skill39_china_social_5in1_migrator.py tests/test_skill40_agent_native_md_remote_mcp_migrator.py
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
       - name: Verify skills.sh CLI discovery
         run: |
           OUT=$(NO_COLOR=1 npx -y skills add . --list 2>&1)
           echo "$OUT"
-          printf "%s\n" "$OUT" | sed -E 's/\x1b\[[0-9;]*m//g' | grep -Eq "Found 39 skills"
+          printf "%s\n" "$OUT" | sed -E 's/\x1b\[[0-9;]*m//g' | grep -Eq "Found 40 skills"
