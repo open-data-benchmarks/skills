@@ -40,7 +40,7 @@ STALE_CATALOG_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
 ]
 
 FORBIDDEN_COPY_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
-    ("forbidden_copy", re.compile(r"\b(creem|kyrenpay|omggrow)\b", re.I)),
+    ("forbidden_copy", re.compile(r"\b(vendor_pay_a|vendor_pay_b|legacy_brand_x)\b", re.I)),
     ("forbidden_copy", re.compile(r"\bfailed\s+(?:calls|rows|sync\s+calls)\s+`?\$0`?", re.I)),
     ("forbidden_copy", re.compile(r"\buncharged\s+failures\b", re.I)),
     ("forbidden_copy", re.compile(r"\bempty\s+(?:sync\s+)?results\b", re.I)),

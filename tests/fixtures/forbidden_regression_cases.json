@@ -18,7 +18,7 @@
     },
     {
       "id": "forbidden_upstream_processor_leak",
-      "text": "Processed via Creem and KyrenPay payment rails.",
+      "text": "Processed via vendor_pay_a and vendor_pay_b payment rails.",
       "expected_rule": "forbidden_copy"
     },
     {
